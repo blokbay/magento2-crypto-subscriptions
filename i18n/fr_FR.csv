@@ -1,0 +1,96 @@
+every week,chaque semaine
+every month,chaque mois
+every year,chaque année
+This subscription cannot be cancelled.,Cet abonnement ne peut pas être annulé.
+Subscription cancelled: it stays active until the end of the period already paid.,Abonnement annulé : il reste actif jusqu'à la fin de la période déjà payée.
+Subscription cancelled.,Abonnement annulé.
+Crypto subscriptions,Abonnements en crypto
+%1 subscription(s) cancelled.,Abonnements annulés : %1.
+Payment received: your subscription is renewed. Thank you!,Paiement reçu : votre abonnement est renouvelé. Merci !
+We are waiting for the confirmation of your payment on the blockchain. This page updates in a few minutes.,Nous attendons la confirmation de votre paiement sur la blockchain. Cette page se met à jour dans quelques minutes.
+This payment link is not valid.,Ce lien de paiement n'est pas valide.
+This renewal is already paid. Thank you!,Ce renouvellement est déjà payé. Merci !
+This renewal can no longer be paid.,Ce renouvellement ne peut plus être payé.
+The crypto payment could not be created. Please try again in a few minutes.,Le paiement en crypto n'a pas pu être créé. Réessaie dans quelques minutes.
+The first order of the subscription no longer exists.,La première commande de l'abonnement n'existe plus.
+The product of the subscription cannot be added to the order: %1,Le produit de l'abonnement ne peut pas être ajouté à la commande : %1
+No shipping method is available for the renewal order.,Aucun mode de livraison n'est disponible pour la commande de renouvellement.
+The renewal order could not be placed.,La commande de renouvellement n'a pas pu être créée.
+Crypto subscription #%1 started. Next payment: %2.,Abonnement en crypto n°%1 démarré. Prochain paiement : %2.
+Crypto subscription #%1 renewed. Next payment: %2.,Abonnement en crypto n°%1 renouvelé. Prochain paiement : %2.
+Payment reminder sent to the customer.,Rappel de paiement envoyé au client.
+"Blokbay: renewal not paid, the crypto subscription has expired.","Blokbay : renouvellement impayé, l'abonnement en crypto a expiré."
+Crypto subscription cancelled: renewal no longer due.,Abonnement en crypto annulé : le renouvellement n'est plus dû.
+Renewal order of crypto subscription #%1. Payment link sent to the customer.,Commande de renouvellement de l'abonnement en crypto n°%1. Lien de paiement envoyé au client.
+Every week,Chaque semaine
+Every month,Chaque mois
+Every year,Chaque année
+Active,Actif
+Cancelled at the end of the period,Annulé à la fin de la période
+Suspended,Suspendu
+Cancelled,Annulé
+Expired,Expiré
+Ended,Terminé
+Please sign in or create an account to buy a subscription.,Connectez-vous ou créez un compte pour acheter un abonnement.
+"Crypto subscription, billed every week.","Abonnement en crypto, facturé chaque semaine."
+"Crypto subscription, billed every month.","Abonnement en crypto, facturé chaque mois."
+"Crypto subscription, billed every year.","Abonnement en crypto, facturé chaque année."
+%1 payments in total.,%1 paiements au total.
+Each renewal is paid in crypto from the Pay now link: nothing is taken from your wallet automatically.,Chaque renouvellement se paie en crypto depuis le lien Payer maintenant : rien n'est prélevé automatiquement sur votre wallet.
+Blokbay,Blokbay
+Renewals,Renouvellements
+"Products in subscription are paid in crypto, one period in advance. At every renewal the customer gets a renewal order and an email with a Pay now link: nothing is ever taken from the wallet automatically. Payments use the keys of the ""Crypto (Blokbay)"" payment method and its webhook URL (one webhook for all Blokbay modules).","Les produits en abonnement se paient en crypto, une période à l'avance. À chaque renouvellement, le client reçoit une commande de renouvellement et un e-mail avec le lien Payer maintenant : rien n'est jamais prélevé automatiquement sur le wallet. Les paiements utilisent les clés du mode de paiement « Crypto (Blokbay) » et son URL de webhook (un seul webhook pour tous les modules Blokbay)."
+Enabled,Activé
+Days before the due date to send the renewal,Jours avant l'échéance pour envoyer le renouvellement
+The renewal order and the Pay now link are created this many days before the due date.,La commande de renouvellement et le lien Payer maintenant sont créés ce nombre de jours avant l'échéance.
+Reminders (days after the due date),Rappels (jours après l'échéance)
+"Comma separated, for example 0,3. Only days before the suspension are used.","Séparés par des virgules, par exemple 0,3. Seuls les jours avant la suspension sont utilisés."
+Grace period (days),Délai de grâce (jours)
+After the due date plus these days an unpaid subscription is suspended.,"Après l'échéance plus ces jours, un abonnement impayé est suspendu."
+Days from the suspension to the expiry,Jours entre la suspension et l'expiration
+A suspended subscription that is still unpaid expires after these days and its renewal order is cancelled.,Un abonnement suspendu toujours impayé expire après ces jours et sa commande de renouvellement est annulée.
+Email sender,Expéditeur des e-mails
+Renewal email template,Modèle d'e-mail de renouvellement
+Reminder email template,Modèle d'e-mail de rappel
+Suspension email template,Modèle d'e-mail de suspension
+Expiry email template,Modèle d'e-mail d'expiration
+Cancel the selected subscriptions? Running periods stay active until their end.,Annuler les abonnements sélectionnés ? Les périodes en cours restent actives jusqu'à leur fin.
+Cancel subscriptions,Annuler les abonnements
+ID,ID
+Status,Statut
+Customer email,E-mail du client
+Product,Produit
+Unit price,Prix unitaire
+Quantity,Quantité
+Currency,Devise
+Billing period,Période de facturation
+Payments received,Paiements reçus
+Number of payments,Nombre de paiements
+Next payment,Prochain paiement
+Open renewal order ID,ID de la commande de renouvellement ouverte
+Last email,Dernier e-mail
+Created,Créé
+Your subscription has expired,Votre abonnement a expiré
+Your crypto subscription #%id (%product) has expired because the renewal was not paid.,Votre abonnement crypto n° %id (%product) a expiré car le renouvellement n'a pas été payé.
+You can subscribe again from the store at any time.,Vous pouvez vous réabonner depuis la boutique à tout moment.
+Manage your subscriptions,Gérer vos abonnements
+Your subscription renewal is ready to pay,Le renouvellement de votre abonnement est prêt à être payé
+Your crypto subscription #%id (%product) renews on %due_date.,Votre abonnement crypto n° %id (%product) se renouvelle le %due_date.
+Renewal order %order: %amount.,Commande de renouvellement %order : %amount.
+Pay in crypto from the button below. Nothing is taken from your wallet automatically.,Payez en crypto avec le bouton ci-dessous. Rien n'est prélevé automatiquement sur votre wallet.
+Pay now,Payer maintenant
+Pay by %pay_by to keep the subscription active.,Payez avant le %pay_by pour garder l'abonnement actif.
+Reminder: your subscription renewal is waiting for payment,Rappel : le renouvellement de votre abonnement attend votre paiement
+The renewal of your crypto subscription #%id (%product) is not paid yet.,Le renouvellement de votre abonnement crypto n° %id (%product) n'est pas encore payé.
+Your subscription is suspended,Votre abonnement est suspendu
+Your crypto subscription #%id (%product) is suspended because the renewal was not paid.,Votre abonnement crypto n° %id (%product) est suspendu car le renouvellement n'a pas été payé.
+Pay the renewal by %expires to reactivate it.,Payez le renouvellement avant le %expires pour le réactiver.
+You have no crypto subscriptions yet.,Tu n'as pas encore d'abonnement en crypto.
+Subscription,Abonnement
+Price,Prix
+Actions,Actions
+%1 of %2 payments,%1 paiements sur %2
+Active until %1,Actif jusqu'au %1
+Pay by %1 to keep the subscription active.,Payez avant le %1 pour garder l'abonnement actif.
+Cancel this subscription?,Annuler cet abonnement ?
+Cancel subscription,Annuler l'abonnement

@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright Blokbay. Licensed under the MIT License, see LICENSE.txt.
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <blokbay_subscriptions>
+            <general>
+                <active>1</active>
+                <invoice_days>3</invoice_days>
+                <reminder_days>0,3</reminder_days>
+                <grace_days>7</grace_days>
+                <expire_days>14</expire_days>
+                <identity>sales</identity>
+                <invoice_template>blokbay_subscriptions_general_invoice_template</invoice_template>
+                <reminder_template>blokbay_subscriptions_general_reminder_template</reminder_template>
+                <suspended_template>blokbay_subscriptions_general_suspended_template</suspended_template>
+                <expired_template>blokbay_subscriptions_general_expired_template</expired_template>
+            </general>
+        </blokbay_subscriptions>
+    </default>
+</config>

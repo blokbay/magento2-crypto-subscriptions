@@ -1,0 +1,96 @@
+every week,co tydzień
+every month,co miesiąc
+every year,co rok
+This subscription cannot be cancelled.,Tej subskrypcji nie można anulować.
+Subscription cancelled: it stays active until the end of the period already paid.,Subskrypcja anulowana: pozostaje aktywna do końca opłaconego okresu.
+Subscription cancelled.,Subskrypcja anulowana.
+Crypto subscriptions,Subskrypcje krypto
+%1 subscription(s) cancelled.,Anulowane subskrypcje: %1.
+Payment received: your subscription is renewed. Thank you!,Płatność otrzymana: subskrypcja została odnowiona. Dziękujemy!
+We are waiting for the confirmation of your payment on the blockchain. This page updates in a few minutes.,Czekamy na potwierdzenie płatności w blockchainie. Ta strona odświeży się za kilka minut.
+This payment link is not valid.,Ten link do płatności jest nieprawidłowy.
+This renewal is already paid. Thank you!,To odnowienie jest już opłacone. Dziękujemy!
+This renewal can no longer be paid.,Tego odnowienia nie można już opłacić.
+The crypto payment could not be created. Please try again in a few minutes.,Nie udało się utworzyć płatności krypto. Spróbuj ponownie za kilka minut.
+The first order of the subscription no longer exists.,Pierwsze zamówienie subskrypcji już nie istnieje.
+The product of the subscription cannot be added to the order: %1,Nie można dodać produktu subskrypcji do zamówienia: %1
+No shipping method is available for the renewal order.,Brak dostępnej metody dostawy dla zamówienia odnowienia.
+The renewal order could not be placed.,Nie udało się utworzyć zamówienia odnowienia.
+Crypto subscription #%1 started. Next payment: %2.,Subskrypcja krypto #%1 rozpoczęta. Następna płatność: %2.
+Crypto subscription #%1 renewed. Next payment: %2.,Subskrypcja krypto #%1 odnowiona. Następna płatność: %2.
+Payment reminder sent to the customer.,Przypomnienie o płatności wysłane do klienta.
+"Blokbay: renewal not paid, the crypto subscription has expired.","Blokbay: odnowienie nieopłacone, subskrypcja krypto wygasła."
+Crypto subscription cancelled: renewal no longer due.,Subskrypcja krypto anulowana: odnowienie nie jest już należne.
+Renewal order of crypto subscription #%1. Payment link sent to the customer.,Zamówienie odnowienia subskrypcji krypto #%1. Link do płatności wysłany do klienta.
+Every week,Co tydzień
+Every month,Co miesiąc
+Every year,Co rok
+Active,Aktywna
+Cancelled at the end of the period,Anulowana z końcem okresu
+Suspended,Zawieszona
+Cancelled,Anulowana
+Expired,Wygasła
+Ended,Zakończona
+Please sign in or create an account to buy a subscription.,"Zaloguj się lub załóż konto, aby kupić subskrypcję."
+"Crypto subscription, billed every week.","Subskrypcja w krypto, rozliczana co tydzień."
+"Crypto subscription, billed every month.","Subskrypcja w krypto, rozliczana co miesiąc."
+"Crypto subscription, billed every year.","Subskrypcja w krypto, rozliczana co rok."
+%1 payments in total.,Łącznie płatności: %1.
+Each renewal is paid in crypto from the Pay now link: nothing is taken from your wallet automatically.,Każde odnowienie opłacasz w krypto z linku Zapłać teraz: nic nie jest pobierane automatycznie z Twojego portfela.
+Blokbay,Blokbay
+Renewals,Odnowienia
+"Products in subscription are paid in crypto, one period in advance. At every renewal the customer gets a renewal order and an email with a Pay now link: nothing is ever taken from the wallet automatically. Payments use the keys of the ""Crypto (Blokbay)"" payment method and its webhook URL (one webhook for all Blokbay modules).","Produkty w subskrypcji opłaca się w krypto, z góry za jeden okres. Przy każdym odnowieniu klient dostaje zamówienie odnowienia i e-mail z linkiem Zapłać teraz: nic nie jest pobierane automatycznie z portfela. Płatności używają kluczy metody płatności ""Crypto (Blokbay)"" i jej adresu webhooka (jeden webhook dla wszystkich modułów Blokbay)."
+Enabled,Włączone
+Days before the due date to send the renewal,Ile dni przed terminem wysłać odnowienie
+The renewal order and the Pay now link are created this many days before the due date.,Zamówienie odnowienia i link Zapłać teraz powstają tyle dni przed terminem.
+Reminders (days after the due date),Przypomnienia (dni po terminie)
+"Comma separated, for example 0,3. Only days before the suspension are used.","Oddzielone przecinkami, np. 0,3. Liczą się tylko dni przed zawieszeniem."
+Grace period (days),Okres karencji (dni)
+After the due date plus these days an unpaid subscription is suspended.,Po terminie plus tyle dni nieopłacona subskrypcja zostaje zawieszona.
+Days from the suspension to the expiry,Dni od zawieszenia do wygaśnięcia
+A suspended subscription that is still unpaid expires after these days and its renewal order is cancelled.,"Zawieszona i nadal nieopłacona subskrypcja wygasa po tylu dniach, a jej zamówienie odnowienia zostaje anulowane."
+Email sender,Nadawca e-maili
+Renewal email template,Szablon e-maila odnowienia
+Reminder email template,Szablon e-maila przypomnienia
+Suspension email template,Szablon e-maila zawieszenia
+Expiry email template,Szablon e-maila wygaśnięcia
+Cancel the selected subscriptions? Running periods stay active until their end.,Anulować wybrane subskrypcje? Trwające okresy pozostają aktywne do końca.
+Cancel subscriptions,Anuluj subskrypcje
+ID,ID
+Status,Status
+Customer email,E-mail klienta
+Product,Produkt
+Unit price,Cena jednostkowa
+Quantity,Ilość
+Currency,Waluta
+Billing period,Okres rozliczeniowy
+Payments received,Otrzymane płatności
+Number of payments,Liczba płatności
+Next payment,Następna płatność
+Open renewal order ID,ID otwartego zamówienia odnowienia
+Last email,Ostatni e-mail
+Created,Utworzono
+Your subscription has expired,Twoja subskrypcja wygasła
+Your crypto subscription #%id (%product) has expired because the renewal was not paid.,"Twoja subskrypcja krypto nr %id (%product) wygasła, ponieważ odnowienie nie zostało opłacone."
+You can subscribe again from the store at any time.,Możesz w każdej chwili ponownie zamówić subskrypcję w sklepie.
+Manage your subscriptions,Zarządzaj subskrypcjami
+Your subscription renewal is ready to pay,Odnowienie subskrypcji czeka na płatność
+Your crypto subscription #%id (%product) renews on %due_date.,Twoja subskrypcja krypto nr %id (%product) odnawia się %due_date.
+Renewal order %order: %amount.,Zamówienie odnowienia %order: %amount.
+Pay in crypto from the button below. Nothing is taken from your wallet automatically.,Zapłać w krypto przyciskiem poniżej. Nic nie jest pobierane automatycznie z Twojego portfela.
+Pay now,Zapłać teraz
+Pay by %pay_by to keep the subscription active.,"Zapłać do %pay_by, aby subskrypcja pozostała aktywna."
+Reminder: your subscription renewal is waiting for payment,Przypomnienie: odnowienie subskrypcji czeka na płatność
+The renewal of your crypto subscription #%id (%product) is not paid yet.,Odnowienie Twojej subskrypcji krypto nr %id (%product) nie jest jeszcze opłacone.
+Your subscription is suspended,Twoja subskrypcja jest zawieszona
+Your crypto subscription #%id (%product) is suspended because the renewal was not paid.,"Twoja subskrypcja krypto nr %id (%product) jest zawieszona, ponieważ odnowienie nie zostało opłacone."
+Pay the renewal by %expires to reactivate it.,"Opłać odnowienie do %expires, aby ją wznowić."
+You have no crypto subscriptions yet.,Nie masz jeszcze żadnych subskrypcji krypto.
+Subscription,Subskrypcja
+Price,Cena
+Actions,Akcje
+%1 of %2 payments,%1 z %2 płatności
+Active until %1,Aktywna do %1
+Pay by %1 to keep the subscription active.,"Zapłać do %1, aby subskrypcja pozostała aktywna."
+Cancel this subscription?,Anulować tę subskrypcję?
+Cancel subscription,Anuluj subskrypcję

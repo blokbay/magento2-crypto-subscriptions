@@ -1,0 +1,96 @@
+every week,毎週
+every month,毎月
+every year,毎年
+This subscription cannot be cancelled.,この定期購入は解約できません。
+Subscription cancelled: it stays active until the end of the period already paid.,定期購入を解約しました。支払い済みの期間の終わりまで有効です。
+Subscription cancelled.,サブスクリプションをキャンセルしました。
+Crypto subscriptions,暗号資産サブスクリプション
+%1 subscription(s) cancelled.,%1 件の定期購入を解約しました。
+Payment received: your subscription is renewed. Thank you!,お支払いを受け付けました。定期購入が更新されました。ありがとうございます。
+We are waiting for the confirmation of your payment on the blockchain. This page updates in a few minutes.,ブロックチェーン上でのお支払いの確認を待っています。このページは数分で更新されます。
+This payment link is not valid.,この支払いリンクは無効です。
+This renewal is already paid. Thank you!,この更新はお支払い済みです。ありがとうございます。
+This renewal can no longer be paid.,この更新はもうお支払いいただけません。
+The crypto payment could not be created. Please try again in a few minutes.,暗号資産の支払いを作成できませんでした。数分後にもう一度お試しください。
+The first order of the subscription no longer exists.,定期購入の最初の注文は存在しません。
+The product of the subscription cannot be added to the order: %1,定期購入の商品を注文に追加できません: %1
+No shipping method is available for the renewal order.,更新注文に使える配送方法がありません。
+The renewal order could not be placed.,更新注文を作成できませんでした。
+Crypto subscription #%1 started. Next payment: %2.,暗号資産サブスクリプション #%1 を開始しました。次回の支払い: %2。
+Crypto subscription #%1 renewed. Next payment: %2.,暗号資産サブスクリプション #%1 を更新しました。次回の支払い: %2。
+Payment reminder sent to the customer.,顧客に支払いのリマインダーを送信しました。
+"Blokbay: renewal not paid, the crypto subscription has expired.",Blokbay: 更新が未払いのため、暗号資産サブスクリプションは期限切れになりました。
+Crypto subscription cancelled: renewal no longer due.,暗号資産サブスクリプションがキャンセルされました。更新の支払いは不要になりました。
+Renewal order of crypto subscription #%1. Payment link sent to the customer.,暗号資産サブスクリプション #%1 の更新注文です。顧客に支払いリンクを送信しました。
+Every week,毎週
+Every month,毎月
+Every year,毎年
+Active,有効
+Cancelled at the end of the period,期間終了時に解約
+Suspended,停止中
+Cancelled,キャンセル済み
+Expired,期限切れ
+Ended,終了
+Please sign in or create an account to buy a subscription.,定期購入を購入するには、ログインするかアカウントを作成してください。
+"Crypto subscription, billed every week.",暗号資産での定期購入（毎週請求）。
+"Crypto subscription, billed every month.",暗号資産での定期購入（毎月請求）。
+"Crypto subscription, billed every year.",暗号資産での定期購入（毎年請求）。
+%1 payments in total.,支払いは合計 %1 回です。
+Each renewal is paid in crypto from the Pay now link: nothing is taken from your wallet automatically.,更新ごとに「今すぐ支払う」リンクから暗号資産でお支払いいただきます。ウォレットから自動で引き落とされることはありません。
+Blokbay,Blokbay
+Renewals,更新
+"Products in subscription are paid in crypto, one period in advance. At every renewal the customer gets a renewal order and an email with a Pay now link: nothing is ever taken from the wallet automatically. Payments use the keys of the ""Crypto (Blokbay)"" payment method and its webhook URL (one webhook for all Blokbay modules).",定期購入の商品は暗号資産で1期間分を前払いします。更新のたびにお客様に更新注文と「今すぐ支払う」リンク付きのメールが届きます。ウォレットから自動で引き落とされることはありません。支払いには決済方法「Crypto (Blokbay)」のキーと Webhook URL を使います（すべての Blokbay モジュールで Webhook は1つ）。
+Enabled,有効
+Days before the due date to send the renewal,更新を送る日数（期日の何日前）
+The renewal order and the Pay now link are created this many days before the due date.,更新注文と「今すぐ支払う」リンクは期日のこの日数前に作成されます。
+Reminders (days after the due date),リマインダー（期日の何日後）
+"Comma separated, for example 0,3. Only days before the suspension are used.","カンマ区切り（例: 0,3）。停止前の日数だけが使われます。"
+Grace period (days),猶予期間（日）
+After the due date plus these days an unpaid subscription is suspended.,期日からこの日数を過ぎても未払いの定期購入は停止されます。
+Days from the suspension to the expiry,停止から失効までの日数
+A suspended subscription that is still unpaid expires after these days and its renewal order is cancelled.,停止中で未払いのままの定期購入はこの日数後に失効し、更新注文はキャンセルされます。
+Email sender,メールの送信者
+Renewal email template,更新メールのテンプレート
+Reminder email template,リマインダーメールのテンプレート
+Suspension email template,停止メールのテンプレート
+Expiry email template,失効メールのテンプレート
+Cancel the selected subscriptions? Running periods stay active until their end.,選択した定期購入を解約しますか？進行中の期間は終了まで有効です。
+Cancel subscriptions,定期購入を解約
+ID,ID
+Status,ステータス
+Customer email,お客様のメール
+Product,商品
+Unit price,単価
+Quantity,数量
+Currency,通貨
+Billing period,請求期間
+Payments received,受領済みの支払い
+Number of payments,支払い回数
+Next payment,次回の支払い
+Open renewal order ID,未払いの更新注文 ID
+Last email,最後のメール
+Created,作成日
+Your subscription has expired,定期購入が失効しました
+Your crypto subscription #%id (%product) has expired because the renewal was not paid.,暗号資産の定期購入 #%id（%product）は更新が支払われなかったため失効しました。
+You can subscribe again from the store at any time.,ストアからいつでも再度お申し込みいただけます。
+Manage your subscriptions,定期購入を管理
+Your subscription renewal is ready to pay,定期購入の更新のお支払い準備ができました
+Your crypto subscription #%id (%product) renews on %due_date.,暗号資産の定期購入 #%id（%product）は %due_date に更新されます。
+Renewal order %order: %amount.,更新注文 %order: %amount
+Pay in crypto from the button below. Nothing is taken from your wallet automatically.,下のボタンから暗号資産でお支払いください。ウォレットから自動で引き落とされることはありません。
+Pay now,今すぐ支払う
+Pay by %pay_by to keep the subscription active.,定期購入を継続するには %pay_by までにお支払いください。
+Reminder: your subscription renewal is waiting for payment,リマインダー: 定期購入の更新がお支払い待ちです
+The renewal of your crypto subscription #%id (%product) is not paid yet.,暗号資産の定期購入 #%id（%product）の更新はまだ支払われていません。
+Your subscription is suspended,定期購入が停止されました
+Your crypto subscription #%id (%product) is suspended because the renewal was not paid.,暗号資産の定期購入 #%id（%product）は更新が支払われなかったため停止されました。
+Pay the renewal by %expires to reactivate it.,%expires までに更新をお支払いいただくと再開されます。
+You have no crypto subscriptions yet.,暗号資産サブスクリプションはまだありません。
+Subscription,サブスクリプション
+Price,価格
+Actions,操作
+%1 of %2 payments,支払い %1 / %2 回
+Active until %1,%1 まで有効
+Pay by %1 to keep the subscription active.,定期購入を継続するには %1 までにお支払いください。
+Cancel this subscription?,このサブスクリプションをキャンセルしますか？
+Cancel subscription,定期購入を解約

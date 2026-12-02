@@ -1,0 +1,56 @@
+{
+    "blokbay_subscription": {
+        "column": {
+            "entity_id": true,
+            "status": true,
+            "customer_id": true,
+            "email": true,
+            "store_id": true,
+            "product_id": true,
+            "sku": true,
+            "name": true,
+            "qty": true,
+            "amount": true,
+            "currency": true,
+            "period": true,
+            "length": true,
+            "payments": true,
+            "anchor": true,
+            "next_at": true,
+            "renewal_order_id": true,
+            "reminders": true,
+            "suspended_at": true,
+            "parent_order_id": true,
+            "parent_item_id": true,
+            "started_at": true,
+            "ended_at": true,
+            "last_notice": true,
+            "last_notice_at": true,
+            "created_at": true,
+            "updated_at": true
+        },
+        "index": {
+            "BLOKBAY_SUBSCRIPTION_STATUS": true,
+            "BLOKBAY_SUBSCRIPTION_CUSTOMER_ID": true
+        },
+        "constraint": {
+            "PRIMARY": true,
+            "BLOKBAY_SUBSCRIPTION_PARENT_ITEM_ID": true
+        }
+    },
+    "blokbay_subscription_order": {
+        "column": {
+            "order_id": true,
+            "subscription_id": true,
+            "kind": true,
+            "due_at": true,
+            "applied_at": true
+        },
+        "index": {
+            "BLOKBAY_SUBSCRIPTION_ORDER_SUBSCRIPTION_ID": true
+        },
+        "constraint": {
+            "PRIMARY": true
+        }
+    }
+}

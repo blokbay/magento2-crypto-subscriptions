@@ -1,0 +1,96 @@
+every week,every week
+every month,every month
+every year,every year
+This subscription cannot be cancelled.,This subscription cannot be cancelled.
+Subscription cancelled: it stays active until the end of the period already paid.,Subscription cancelled: it stays active until the end of the period already paid.
+Subscription cancelled.,Subscription cancelled.
+Crypto subscriptions,Crypto subscriptions
+%1 subscription(s) cancelled.,%1 subscription(s) cancelled.
+Payment received: your subscription is renewed. Thank you!,Payment received: your subscription is renewed. Thank you!
+We are waiting for the confirmation of your payment on the blockchain. This page updates in a few minutes.,We are waiting for the confirmation of your payment on the blockchain. This page updates in a few minutes.
+This payment link is not valid.,This payment link is not valid.
+This renewal is already paid. Thank you!,This renewal is already paid. Thank you!
+This renewal can no longer be paid.,This renewal can no longer be paid.
+The crypto payment could not be created. Please try again in a few minutes.,The crypto payment could not be created. Please try again in a few minutes.
+The first order of the subscription no longer exists.,The first order of the subscription no longer exists.
+The product of the subscription cannot be added to the order: %1,The product of the subscription cannot be added to the order: %1
+No shipping method is available for the renewal order.,No shipping method is available for the renewal order.
+The renewal order could not be placed.,The renewal order could not be placed.
+Crypto subscription #%1 started. Next payment: %2.,Crypto subscription #%1 started. Next payment: %2.
+Crypto subscription #%1 renewed. Next payment: %2.,Crypto subscription #%1 renewed. Next payment: %2.
+Payment reminder sent to the customer.,Payment reminder sent to the customer.
+"Blokbay: renewal not paid, the crypto subscription has expired.","Blokbay: renewal not paid, the crypto subscription has expired."
+Crypto subscription cancelled: renewal no longer due.,Crypto subscription cancelled: renewal no longer due.
+Renewal order of crypto subscription #%1. Payment link sent to the customer.,Renewal order of crypto subscription #%1. Payment link sent to the customer.
+Every week,Every week
+Every month,Every month
+Every year,Every year
+Active,Active
+Cancelled at the end of the period,Cancelled at the end of the period
+Suspended,Suspended
+Cancelled,Cancelled
+Expired,Expired
+Ended,Ended
+Please sign in or create an account to buy a subscription.,Please sign in or create an account to buy a subscription.
+"Crypto subscription, billed every week.","Crypto subscription, billed every week."
+"Crypto subscription, billed every month.","Crypto subscription, billed every month."
+"Crypto subscription, billed every year.","Crypto subscription, billed every year."
+%1 payments in total.,%1 payments in total.
+Each renewal is paid in crypto from the Pay now link: nothing is taken from your wallet automatically.,Each renewal is paid in crypto from the Pay now link: nothing is taken from your wallet automatically.
+Blokbay,Blokbay
+Renewals,Renewals
+"Products in subscription are paid in crypto, one period in advance. At every renewal the customer gets a renewal order and an email with a Pay now link: nothing is ever taken from the wallet automatically. Payments use the keys of the ""Crypto (Blokbay)"" payment method and its webhook URL (one webhook for all Blokbay modules).","Products in subscription are paid in crypto, one period in advance. At every renewal the customer gets a renewal order and an email with a Pay now link: nothing is ever taken from the wallet automatically. Payments use the keys of the ""Crypto (Blokbay)"" payment method and its webhook URL (one webhook for all Blokbay modules)."
+Enabled,Enabled
+Days before the due date to send the renewal,Days before the due date to send the renewal
+The renewal order and the Pay now link are created this many days before the due date.,The renewal order and the Pay now link are created this many days before the due date.
+Reminders (days after the due date),Reminders (days after the due date)
+"Comma separated, for example 0,3. Only days before the suspension are used.","Comma separated, for example 0,3. Only days before the suspension are used."
+Grace period (days),Grace period (days)
+After the due date plus these days an unpaid subscription is suspended.,After the due date plus these days an unpaid subscription is suspended.
+Days from the suspension to the expiry,Days from the suspension to the expiry
+A suspended subscription that is still unpaid expires after these days and its renewal order is cancelled.,A suspended subscription that is still unpaid expires after these days and its renewal order is cancelled.
+Email sender,Email sender
+Renewal email template,Renewal email template
+Reminder email template,Reminder email template
+Suspension email template,Suspension email template
+Expiry email template,Expiry email template
+Cancel the selected subscriptions? Running periods stay active until their end.,Cancel the selected subscriptions? Running periods stay active until their end.
+Cancel subscriptions,Cancel subscriptions
+ID,ID
+Status,Status
+Customer email,Customer email
+Product,Product
+Unit price,Unit price
+Quantity,Quantity
+Currency,Currency
+Billing period,Billing period
+Payments received,Payments received
+Number of payments,Number of payments
+Next payment,Next payment
+Open renewal order ID,Open renewal order ID
+Last email,Last email
+Created,Created
+Your subscription has expired,Your subscription has expired
+Your crypto subscription #%id (%product) has expired because the renewal was not paid.,Your crypto subscription #%id (%product) has expired because the renewal was not paid.
+You can subscribe again from the store at any time.,You can subscribe again from the store at any time.
+Manage your subscriptions,Manage your subscriptions
+Your subscription renewal is ready to pay,Your subscription renewal is ready to pay
+Your crypto subscription #%id (%product) renews on %due_date.,Your crypto subscription #%id (%product) renews on %due_date.
+Renewal order %order: %amount.,Renewal order %order: %amount.
+Pay in crypto from the button below. Nothing is taken from your wallet automatically.,Pay in crypto from the button below. Nothing is taken from your wallet automatically.
+Pay now,Pay now
+Pay by %pay_by to keep the subscription active.,Pay by %pay_by to keep the subscription active.
+Reminder: your subscription renewal is waiting for payment,Reminder: your subscription renewal is waiting for payment
+The renewal of your crypto subscription #%id (%product) is not paid yet.,The renewal of your crypto subscription #%id (%product) is not paid yet.
+Your subscription is suspended,Your subscription is suspended
+Your crypto subscription #%id (%product) is suspended because the renewal was not paid.,Your crypto subscription #%id (%product) is suspended because the renewal was not paid.
+Pay the renewal by %expires to reactivate it.,Pay the renewal by %expires to reactivate it.
+You have no crypto subscriptions yet.,You have no crypto subscriptions yet.
+Subscription,Subscription
+Price,Price
+Actions,Actions
+%1 of %2 payments,%1 of %2 payments
+Active until %1,Active until %1
+Pay by %1 to keep the subscription active.,Pay by %1 to keep the subscription active.
+Cancel this subscription?,Cancel this subscription?
+Cancel subscription,Cancel subscription

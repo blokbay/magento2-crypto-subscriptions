@@ -1,0 +1,96 @@
+every week,हर हफ़्ते
+every month,हर महीने
+every year,हर साल
+This subscription cannot be cancelled.,इस सदस्यता को रद्द नहीं किया जा सकता।
+Subscription cancelled: it stays active until the end of the period already paid.,सदस्यता रद्द हुई: यह पहले से भुगतान की गई अवधि के अंत तक सक्रिय रहेगी।
+Subscription cancelled.,सब्सक्रिप्शन रद्द कर दिया गया।
+Crypto subscriptions,क्रिप्टो सब्सक्रिप्शन
+%1 subscription(s) cancelled.,%1 सदस्यताएँ रद्द की गईं।
+Payment received: your subscription is renewed. Thank you!,भुगतान मिल गया: आपकी सदस्यता नवीनीकृत हो गई है। धन्यवाद!
+We are waiting for the confirmation of your payment on the blockchain. This page updates in a few minutes.,हम ब्लॉकचेन पर आपके भुगतान की पुष्टि की प्रतीक्षा कर रहे हैं। यह पेज कुछ मिनटों में अपडेट होगा।
+This payment link is not valid.,यह पेमेंट लिंक मान्य नहीं है।
+This renewal is already paid. Thank you!,इस नवीनीकरण का भुगतान पहले ही हो चुका है। धन्यवाद!
+This renewal can no longer be paid.,इस नवीनीकरण का भुगतान अब नहीं किया जा सकता।
+The crypto payment could not be created. Please try again in a few minutes.,क्रिप्टो पेमेंट नहीं बनाया जा सका। कृपया कुछ मिनट बाद फिर से कोशिश करें।
+The first order of the subscription no longer exists.,सदस्यता का पहला ऑर्डर अब मौजूद नहीं है।
+The product of the subscription cannot be added to the order: %1,सदस्यता का उत्पाद ऑर्डर में नहीं जोड़ा जा सकता: %1
+No shipping method is available for the renewal order.,नवीनीकरण ऑर्डर के लिए कोई शिपिंग तरीका उपलब्ध नहीं है।
+The renewal order could not be placed.,नवीनीकरण ऑर्डर नहीं बनाया जा सका।
+Crypto subscription #%1 started. Next payment: %2.,क्रिप्टो सब्सक्रिप्शन #%1 शुरू हो गया। अगला पेमेंट: %2।
+Crypto subscription #%1 renewed. Next payment: %2.,क्रिप्टो सब्सक्रिप्शन #%1 रिन्यू हो गया। अगला पेमेंट: %2।
+Payment reminder sent to the customer.,पेमेंट रिमाइंडर ग्राहक को भेज दिया गया।
+"Blokbay: renewal not paid, the crypto subscription has expired.","Blokbay: रिन्यूअल का पेमेंट नहीं हुआ, क्रिप्टो सब्सक्रिप्शन समाप्त हो गया।"
+Crypto subscription cancelled: renewal no longer due.,क्रिप्टो सब्सक्रिप्शन रद्द: रिन्यूअल अब देय नहीं है।
+Renewal order of crypto subscription #%1. Payment link sent to the customer.,क्रिप्टो सब्सक्रिप्शन #%1 का रिन्यूअल ऑर्डर। पेमेंट लिंक ग्राहक को भेज दिया गया।
+Every week,हर हफ़्ते
+Every month,हर महीने
+Every year,हर साल
+Active,सक्रिय
+Cancelled at the end of the period,अवधि के अंत में रद्द
+Suspended,निलंबित
+Cancelled,रद्द
+Expired,समाप्त
+Ended,पूरा हुआ
+Please sign in or create an account to buy a subscription.,सदस्यता खरीदने के लिए साइन इन करें या खाता बनाएँ।
+"Crypto subscription, billed every week.","क्रिप्टो सदस्यता, हर सप्ताह बिल।"
+"Crypto subscription, billed every month.","क्रिप्टो सदस्यता, हर महीने बिल।"
+"Crypto subscription, billed every year.","क्रिप्टो सदस्यता, हर साल बिल।"
+%1 payments in total.,कुल %1 भुगतान।
+Each renewal is paid in crypto from the Pay now link: nothing is taken from your wallet automatically.,हर नवीनीकरण का भुगतान 'अभी भुगतान करें' लिंक से क्रिप्टो में होता है: आपके वॉलेट से अपने आप कुछ नहीं कटता।
+Blokbay,Blokbay
+Renewals,रिन्यूअल
+"Products in subscription are paid in crypto, one period in advance. At every renewal the customer gets a renewal order and an email with a Pay now link: nothing is ever taken from the wallet automatically. Payments use the keys of the ""Crypto (Blokbay)"" payment method and its webhook URL (one webhook for all Blokbay modules).","सदस्यता वाले उत्पादों का भुगतान क्रिप्टो में, एक अवधि पहले किया जाता है। हर नवीनीकरण पर ग्राहक को नवीनीकरण ऑर्डर और 'अभी भुगतान करें' लिंक वाला ईमेल मिलता है: वॉलेट से कभी अपने आप कुछ नहीं कटता। भुगतान ""Crypto (Blokbay)"" भुगतान तरीके की कुंजियाँ और उसका वेबहुक URL इस्तेमाल करते हैं (सभी Blokbay मॉड्यूल के लिए एक वेबहुक)।"
+Enabled,सक्रिय
+Days before the due date to send the renewal,देय तिथि से कितने दिन पहले नवीनीकरण भेजें
+The renewal order and the Pay now link are created this many days before the due date.,नवीनीकरण ऑर्डर और 'अभी भुगतान करें' लिंक देय तिथि से इतने दिन पहले बनते हैं।
+Reminders (days after the due date),रिमाइंडर (देय तिथि के बाद के दिन)
+"Comma separated, for example 0,3. Only days before the suspension are used.","कॉमा से अलग करें, जैसे 0,3। केवल निलंबन से पहले के दिन इस्तेमाल होते हैं।"
+Grace period (days),छूट अवधि (दिन)
+After the due date plus these days an unpaid subscription is suspended.,देय तिथि के बाद इतने दिन बीतने पर बिना भुगतान वाली सदस्यता निलंबित हो जाती है।
+Days from the suspension to the expiry,निलंबन से समाप्ति तक के दिन
+A suspended subscription that is still unpaid expires after these days and its renewal order is cancelled.,निलंबित और अब भी बिना भुगतान वाली सदस्यता इतने दिनों बाद समाप्त होती है और उसका नवीनीकरण ऑर्डर रद्द हो जाता है।
+Email sender,ईमेल प्रेषक
+Renewal email template,नवीनीकरण ईमेल टेम्पलेट
+Reminder email template,रिमाइंडर ईमेल टेम्पलेट
+Suspension email template,निलंबन ईमेल टेम्पलेट
+Expiry email template,समाप्ति ईमेल टेम्पलेट
+Cancel the selected subscriptions? Running periods stay active until their end.,चुनी गई सदस्यताएँ रद्द करें? चल रही अवधियाँ अपने अंत तक सक्रिय रहेंगी।
+Cancel subscriptions,सदस्यताएँ रद्द करें
+ID,ID
+Status,स्थिति
+Customer email,ग्राहक ईमेल
+Product,उत्पाद
+Unit price,इकाई मूल्य
+Quantity,मात्रा
+Currency,मुद्रा
+Billing period,बिलिंग अवधि
+Payments received,प्राप्त भुगतान
+Number of payments,पेमेंट की संख्या
+Next payment,अगला पेमेंट
+Open renewal order ID,खुले नवीनीकरण ऑर्डर की ID
+Last email,अंतिम ईमेल
+Created,बनाया गया
+Your subscription has expired,आपकी सदस्यता समाप्त हो गई है
+Your crypto subscription #%id (%product) has expired because the renewal was not paid.,आपकी क्रिप्टो सदस्यता #%id (%product) नवीनीकरण का भुगतान न होने के कारण समाप्त हो गई है।
+You can subscribe again from the store at any time.,आप किसी भी समय स्टोर से फिर से सदस्यता ले सकते हैं।
+Manage your subscriptions,अपनी सदस्यताएँ प्रबंधित करें
+Your subscription renewal is ready to pay,आपकी सदस्यता का नवीनीकरण भुगतान के लिए तैयार है
+Your crypto subscription #%id (%product) renews on %due_date.,आपकी क्रिप्टो सदस्यता #%id (%product) का नवीनीकरण %due_date को है।
+Renewal order %order: %amount.,नवीनीकरण ऑर्डर %order: %amount।
+Pay in crypto from the button below. Nothing is taken from your wallet automatically.,नीचे दिए बटन से क्रिप्टो में भुगतान करें। आपके वॉलेट से अपने आप कुछ नहीं कटता।
+Pay now,अभी पेमेंट करें
+Pay by %pay_by to keep the subscription active.,सदस्यता सक्रिय रखने के लिए %pay_by तक भुगतान करें।
+Reminder: your subscription renewal is waiting for payment,रिमाइंडर: आपकी सदस्यता का नवीनीकरण भुगतान की प्रतीक्षा में है
+The renewal of your crypto subscription #%id (%product) is not paid yet.,आपकी क्रिप्टो सदस्यता #%id (%product) के नवीनीकरण का भुगतान अभी नहीं हुआ है।
+Your subscription is suspended,आपकी सदस्यता निलंबित है
+Your crypto subscription #%id (%product) is suspended because the renewal was not paid.,आपकी क्रिप्टो सदस्यता #%id (%product) नवीनीकरण का भुगतान न होने के कारण निलंबित है।
+Pay the renewal by %expires to reactivate it.,इसे फिर से सक्रिय करने के लिए %expires तक नवीनीकरण का भुगतान करें।
+You have no crypto subscriptions yet.,आपके पास अभी कोई क्रिप्टो सब्सक्रिप्शन नहीं है।
+Subscription,सब्सक्रिप्शन
+Price,मूल्य
+Actions,कार्रवाइयाँ
+%1 of %2 payments,%2 में से %1 भुगतान
+Active until %1,%1 तक सक्रिय
+Pay by %1 to keep the subscription active.,सदस्यता सक्रिय रखने के लिए %1 तक भुगतान करें।
+Cancel this subscription?,यह सब्सक्रिप्शन रद्द करें?
+Cancel subscription,सदस्यता रद्द करें

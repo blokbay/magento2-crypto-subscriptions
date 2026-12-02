@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright Blokbay. Licensed under the MIT License, see LICENSE.txt.
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Email:etc/email_templates.xsd">
+    <template id="blokbay_subscriptions_general_invoice_template" label="Crypto subscription: renewal"
+              file="renewal_invoice.html" type="html" module="Blokbay_Subscriptions" area="frontend"/>
+    <template id="blokbay_subscriptions_general_reminder_template" label="Crypto subscription: reminder"
+              file="renewal_reminder.html" type="html" module="Blokbay_Subscriptions" area="frontend"/>
+    <template id="blokbay_subscriptions_general_suspended_template" label="Crypto subscription: suspended"
+              file="renewal_suspended.html" type="html" module="Blokbay_Subscriptions" area="frontend"/>
+    <template id="blokbay_subscriptions_general_expired_template" label="Crypto subscription: expired"
+              file="renewal_expired.html" type="html" module="Blokbay_Subscriptions" area="frontend"/>
+</config>

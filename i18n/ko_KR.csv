@@ -1,0 +1,96 @@
+every week,매주
+every month,매월
+every year,매년
+This subscription cannot be cancelled.,이 구독은 해지할 수 없습니다.
+Subscription cancelled: it stays active until the end of the period already paid.,구독이 해지되었습니다. 이미 결제한 기간이 끝날 때까지 유지됩니다.
+Subscription cancelled.,구독이 취소되었습니다.
+Crypto subscriptions,암호화폐 구독
+%1 subscription(s) cancelled.,구독 %1건이 해지되었습니다.
+Payment received: your subscription is renewed. Thank you!,결제가 완료되어 구독이 갱신되었습니다. 감사합니다!
+We are waiting for the confirmation of your payment on the blockchain. This page updates in a few minutes.,블록체인에서 결제 확인을 기다리고 있습니다. 이 페이지는 몇 분 안에 업데이트됩니다.
+This payment link is not valid.,이 결제 링크는 유효하지 않습니다.
+This renewal is already paid. Thank you!,이 갱신은 이미 결제되었습니다. 감사합니다!
+This renewal can no longer be paid.,이 갱신은 더 이상 결제할 수 없습니다.
+The crypto payment could not be created. Please try again in a few minutes.,암호화폐 결제를 생성할 수 없습니다. 몇 분 후 다시 시도하세요.
+The first order of the subscription no longer exists.,구독의 첫 주문이 더 이상 존재하지 않습니다.
+The product of the subscription cannot be added to the order: %1,구독 상품을 주문에 추가할 수 없습니다: %1
+No shipping method is available for the renewal order.,갱신 주문에 사용할 수 있는 배송 방법이 없습니다.
+The renewal order could not be placed.,갱신 주문을 생성할 수 없습니다.
+Crypto subscription #%1 started. Next payment: %2.,암호화폐 구독 #%1이(가) 시작되었습니다. 다음 결제: %2.
+Crypto subscription #%1 renewed. Next payment: %2.,암호화폐 구독 #%1이(가) 갱신되었습니다. 다음 결제: %2.
+Payment reminder sent to the customer.,고객에게 결제 알림을 보냈습니다.
+"Blokbay: renewal not paid, the crypto subscription has expired.",Blokbay: 갱신이 결제되지 않아 암호화폐 구독이 만료되었습니다.
+Crypto subscription cancelled: renewal no longer due.,암호화폐 구독이 취소되었습니다. 더 이상 갱신 결제가 필요하지 않습니다.
+Renewal order of crypto subscription #%1. Payment link sent to the customer.,암호화폐 구독 #%1의 갱신 주문입니다. 고객에게 결제 링크를 보냈습니다.
+Every week,매주
+Every month,매월
+Every year,매년
+Active,활성
+Cancelled at the end of the period,기간 종료 시 해지
+Suspended,일시 중지됨
+Cancelled,취소됨
+Expired,만료됨
+Ended,종료됨
+Please sign in or create an account to buy a subscription.,구독을 구매하려면 로그인하거나 계정을 만드세요.
+"Crypto subscription, billed every week.","암호화폐 구독, 매주 청구됩니다."
+"Crypto subscription, billed every month.","암호화폐 구독, 매월 청구됩니다."
+"Crypto subscription, billed every year.","암호화폐 구독, 매년 청구됩니다."
+%1 payments in total.,총 %1회 결제.
+Each renewal is paid in crypto from the Pay now link: nothing is taken from your wallet automatically.,갱신할 때마다 '지금 결제' 링크로 암호화폐 결제를 합니다. 지갑에서 자동으로 빠져나가는 금액은 없습니다.
+Blokbay,Blokbay
+Renewals,갱신
+"Products in subscription are paid in crypto, one period in advance. At every renewal the customer gets a renewal order and an email with a Pay now link: nothing is ever taken from the wallet automatically. Payments use the keys of the ""Crypto (Blokbay)"" payment method and its webhook URL (one webhook for all Blokbay modules).",구독 상품은 암호화폐로 한 기간을 미리 결제합니다. 갱신할 때마다 고객은 갱신 주문과 '지금 결제' 링크가 담긴 이메일을 받습니다. 지갑에서 자동으로 빠져나가는 금액은 없습니다. 결제에는 'Crypto (Blokbay)' 결제 수단의 키와 웹훅 URL이 사용됩니다(모든 Blokbay 모듈에 웹훅 하나).
+Enabled,사용
+Days before the due date to send the renewal,만기 며칠 전에 갱신을 보낼지
+The renewal order and the Pay now link are created this many days before the due date.,갱신 주문과 '지금 결제' 링크는 만기 이 일수 전에 생성됩니다.
+Reminders (days after the due date),알림(만기 후 일수)
+"Comma separated, for example 0,3. Only days before the suspension are used.","쉼표로 구분, 예: 0,3. 일시 정지 전의 일수만 사용됩니다."
+Grace period (days),유예 기간(일)
+After the due date plus these days an unpaid subscription is suspended.,만기 후 이 일수가 지나면 미결제 구독은 일시 정지됩니다.
+Days from the suspension to the expiry,일시 정지부터 만료까지 일수
+A suspended subscription that is still unpaid expires after these days and its renewal order is cancelled.,일시 정지 후에도 미결제인 구독은 이 일수 후 만료되고 갱신 주문은 취소됩니다.
+Email sender,이메일 발신자
+Renewal email template,갱신 이메일 템플릿
+Reminder email template,알림 이메일 템플릿
+Suspension email template,일시 정지 이메일 템플릿
+Expiry email template,만료 이메일 템플릿
+Cancel the selected subscriptions? Running periods stay active until their end.,선택한 구독을 해지할까요? 진행 중인 기간은 끝날 때까지 유지됩니다.
+Cancel subscriptions,구독 해지
+ID,ID
+Status,상태
+Customer email,고객 이메일
+Product,상품
+Unit price,단가
+Quantity,수량
+Currency,통화
+Billing period,결제 주기
+Payments received,받은 결제
+Number of payments,결제 횟수
+Next payment,다음 결제
+Open renewal order ID,열린 갱신 주문 ID
+Last email,마지막 이메일
+Created,생성일
+Your subscription has expired,구독이 만료되었습니다
+Your crypto subscription #%id (%product) has expired because the renewal was not paid.,갱신이 결제되지 않아 암호화폐 구독 #%id(%product)이(가) 만료되었습니다.
+You can subscribe again from the store at any time.,언제든지 스토어에서 다시 구독할 수 있습니다.
+Manage your subscriptions,구독 관리
+Your subscription renewal is ready to pay,구독 갱신 결제가 준비되었습니다
+Your crypto subscription #%id (%product) renews on %due_date.,암호화폐 구독 #%id(%product)은(는) %due_date에 갱신됩니다.
+Renewal order %order: %amount.,갱신 주문 %order: %amount.
+Pay in crypto from the button below. Nothing is taken from your wallet automatically.,아래 버튼으로 암호화폐 결제를 하세요. 지갑에서 자동으로 빠져나가는 금액은 없습니다.
+Pay now,지금 결제
+Pay by %pay_by to keep the subscription active.,구독을 유지하려면 %pay_by까지 결제하세요.
+Reminder: your subscription renewal is waiting for payment,알림: 구독 갱신 결제를 기다리고 있습니다
+The renewal of your crypto subscription #%id (%product) is not paid yet.,암호화폐 구독 #%id(%product) 갱신이 아직 결제되지 않았습니다.
+Your subscription is suspended,구독이 일시 정지되었습니다
+Your crypto subscription #%id (%product) is suspended because the renewal was not paid.,갱신이 결제되지 않아 암호화폐 구독 #%id(%product)이(가) 일시 정지되었습니다.
+Pay the renewal by %expires to reactivate it.,다시 활성화하려면 %expires까지 갱신을 결제하세요.
+You have no crypto subscriptions yet.,아직 암호화폐 구독이 없습니다.
+Subscription,구독
+Price,가격
+Actions,작업
+%1 of %2 payments,%2회 중 %1회 결제
+Active until %1,%1까지 활성
+Pay by %1 to keep the subscription active.,구독을 유지하려면 %1까지 결제하세요.
+Cancel this subscription?,이 구독을 취소하시겠습니까?
+Cancel subscription,구독 해지

@@ -1,0 +1,11 @@
+<!--@subject {{trans "Your subscription has expired"}} @-->
+<!--@vars {
+"var subscription_id":"Subscription number",
+"var product_name":"Product",
+"var account_url|raw":"Subscriptions page"
+} @-->
+{{template config_path="design/email/header_template"}}
+<p>{{trans "Your crypto subscription #%id (%product) has expired because the renewal was not paid." id=$subscription_id product=$product_name}}</p>
+<p>{{trans "You can subscribe again from the store at any time."}}</p>
+<p><a href="{{var account_url|raw}}">{{trans "Manage your subscriptions"}}</a></p>
+{{template config_path="design/email/footer_template"}}

@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright Blokbay. Licensed under the MIT License, see LICENSE.txt.
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Blokbay\Payment\Model\Applier">
+        <plugin name="blokbay_subscriptions_keep_renewal_open" type="Blokbay\Subscriptions\Plugin\ApplierPlugin"
+                sortOrder="20"/>
+    </type>
+    <type name="Magento\Payment\Model\MethodList">
+        <plugin name="blokbay_subscriptions_crypto_only" type="Blokbay\Subscriptions\Plugin\MethodListPlugin"/>
+    </type>
+    <type name="Magento\Checkout\Helper\Data">
+        <plugin name="blokbay_subscriptions_account_required" type="Blokbay\Subscriptions\Plugin\GuestCheckoutPlugin"/>
+    </type>
+    <type name="Magento\Checkout\Api\GuestPaymentInformationManagementInterface">
+        <plugin name="blokbay_subscriptions_no_guest" type="Blokbay\Subscriptions\Plugin\GuestPlaceOrderPlugin"/>
+    </type>
+    <type name="Magento\Framework\Console\CommandListInterface">
+        <arguments>
+            <argument name="commands" xsi:type="array">
+                <item name="blokbay_subscriptions_run" xsi:type="object">Blokbay\Subscriptions\Console\Command\RunCommand</item>
+            </argument>
+        </arguments>
+    </type>
+    <type name="Blokbay\Subscriptions\Console\Command\RunCommand">
+        <arguments>
+            <argument name="renewals" xsi:type="object">Blokbay\Subscriptions\Model\Renewals\Proxy</argument>
+        </arguments>
+    </type>
+    <virtualType name="Blokbay\Subscriptions\Model\ResourceModel\Subscription\Grid\Collection"
+                 type="Magento\Framework\View\Element\UiComponent\DataProvider\SearchResult">
+        <arguments>
+            <argument name="mainTable" xsi:type="string">blokbay_subscription</argument>
+            <argument name="resourceModel" xsi:type="string">Blokbay\Subscriptions\Model\ResourceModel\Subscription</argument>
+        </arguments>
+    </virtualType>
+    <type name="Magento\Framework\View\Element\UiComponent\DataProvider\CollectionFactory">
+        <arguments>
+            <argument name="collections" xsi:type="array">
+                <item name="blokbay_subscription_listing_data_source" xsi:type="string">Blokbay\Subscriptions\Model\ResourceModel\Subscription\Grid\Collection</item>
+            </argument>
+        </arguments>
+    </type>
+</config>

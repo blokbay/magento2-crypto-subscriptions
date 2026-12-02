@@ -1,0 +1,96 @@
+every week,كل أسبوع
+every month,كل شهر
+every year,كل سنة
+This subscription cannot be cancelled.,لا يمكن إلغاء هذا الاشتراك.
+Subscription cancelled: it stays active until the end of the period already paid.,تم إلغاء الاشتراك: يبقى فعالًا حتى نهاية الفترة المدفوعة.
+Subscription cancelled.,تم إلغاء الاشتراك.
+Crypto subscriptions,اشتراكات العملات المشفرة
+%1 subscription(s) cancelled.,عدد الاشتراكات الملغاة: %1.
+Payment received: your subscription is renewed. Thank you!,تم استلام الدفعة: تم تجديد اشتراكك. شكرًا لك!
+We are waiting for the confirmation of your payment on the blockchain. This page updates in a few minutes.,ننتظر تأكيد دفعتك على البلوكشين. تتحدث هذه الصفحة خلال دقائق.
+This payment link is not valid.,رابط الدفع هذا غير صالح.
+This renewal is already paid. Thank you!,تم دفع هذا التجديد بالفعل. شكرًا لك!
+This renewal can no longer be paid.,لم يعد بالإمكان دفع هذا التجديد.
+The crypto payment could not be created. Please try again in a few minutes.,تعذر إنشاء الدفعة بالعملات المشفرة. يرجى المحاولة مرة أخرى بعد بضع دقائق.
+The first order of the subscription no longer exists.,لم يعد الطلب الأول للاشتراك موجودًا.
+The product of the subscription cannot be added to the order: %1,لا يمكن إضافة منتج الاشتراك إلى الطلب: %1
+No shipping method is available for the renewal order.,لا توجد طريقة شحن متاحة لطلب التجديد.
+The renewal order could not be placed.,تعذر إنشاء طلب التجديد.
+Crypto subscription #%1 started. Next payment: %2.,بدأ الاشتراك بالعملات المشفرة رقم #%1. الدفعة التالية: %2.
+Crypto subscription #%1 renewed. Next payment: %2.,تم تجديد الاشتراك بالعملات المشفرة رقم #%1. الدفعة التالية: %2.
+Payment reminder sent to the customer.,تم إرسال تذكير بالدفع إلى العميل.
+"Blokbay: renewal not paid, the crypto subscription has expired.",Blokbay: لم يتم دفع التجديد، وانتهت صلاحية الاشتراك بالعملات المشفرة.
+Crypto subscription cancelled: renewal no longer due.,تم إلغاء الاشتراك بالعملات المشفرة: لم يعد التجديد مستحقًا.
+Renewal order of crypto subscription #%1. Payment link sent to the customer.,طلب تجديد الاشتراك بالعملات المشفرة رقم #%1. تم إرسال رابط الدفع إلى العميل.
+Every week,كل أسبوع
+Every month,كل شهر
+Every year,كل سنة
+Active,نشط
+Cancelled at the end of the period,ملغى في نهاية الفترة
+Suspended,معلّق
+Cancelled,ملغى
+Expired,منتهي الصلاحية
+Ended,منتهٍ
+Please sign in or create an account to buy a subscription.,سجّل الدخول أو أنشئ حسابًا لشراء اشتراك.
+"Crypto subscription, billed every week.",اشتراك بالعملات المشفرة، يُحتسب كل أسبوع.
+"Crypto subscription, billed every month.",اشتراك بالعملات المشفرة، يُحتسب كل شهر.
+"Crypto subscription, billed every year.",اشتراك بالعملات المشفرة، يُحتسب كل سنة.
+%1 payments in total.,إجمالي الدفعات: %1.
+Each renewal is paid in crypto from the Pay now link: nothing is taken from your wallet automatically.,يُدفع كل تجديد بالعملات المشفرة من رابط ادفع الآن: لا يُسحب أي مبلغ من محفظتك تلقائيًا.
+Blokbay,Blokbay
+Renewals,التجديدات
+"Products in subscription are paid in crypto, one period in advance. At every renewal the customer gets a renewal order and an email with a Pay now link: nothing is ever taken from the wallet automatically. Payments use the keys of the ""Crypto (Blokbay)"" payment method and its webhook URL (one webhook for all Blokbay modules).","تُدفع منتجات الاشتراك بالعملات المشفرة مقدمًا لفترة واحدة. عند كل تجديد يتلقى العميل طلب تجديد وبريدًا إلكترونيًا يحتوي على رابط ادفع الآن: لا يُسحب أي مبلغ من المحفظة تلقائيًا أبدًا. تستخدم المدفوعات مفاتيح طريقة الدفع ""Crypto (Blokbay)"" ورابط الويب هوك الخاص بها (ويب هوك واحد لجميع وحدات Blokbay)."
+Enabled,مفعّل
+Days before the due date to send the renewal,عدد الأيام قبل الاستحقاق لإرسال التجديد
+The renewal order and the Pay now link are created this many days before the due date.,يُنشأ طلب التجديد ورابط ادفع الآن قبل الاستحقاق بهذا العدد من الأيام.
+Reminders (days after the due date),التذكيرات (أيام بعد الاستحقاق)
+"Comma separated, for example 0,3. Only days before the suspension are used.","مفصولة بفواصل، مثل 0,3. تُستخدم الأيام قبل الإيقاف فقط."
+Grace period (days),فترة السماح (أيام)
+After the due date plus these days an unpaid subscription is suspended.,بعد الاستحقاق بهذه الأيام يُوقف الاشتراك غير المدفوع.
+Days from the suspension to the expiry,الأيام من الإيقاف حتى الانتهاء
+A suspended subscription that is still unpaid expires after these days and its renewal order is cancelled.,ينتهي الاشتراك الموقوف وغير المدفوع بعد هذه الأيام ويُلغى طلب تجديده.
+Email sender,مرسل البريد الإلكتروني
+Renewal email template,قالب بريد التجديد
+Reminder email template,قالب بريد التذكير
+Suspension email template,قالب بريد الإيقاف
+Expiry email template,قالب بريد الانتهاء
+Cancel the selected subscriptions? Running periods stay active until their end.,هل تريد إلغاء الاشتراكات المحددة؟ تبقى الفترات الجارية فعالة حتى نهايتها.
+Cancel subscriptions,إلغاء الاشتراكات
+ID,المعرّف
+Status,الحالة
+Customer email,بريد العميل
+Product,المنتج
+Unit price,سعر الوحدة
+Quantity,الكمية
+Currency,العملة
+Billing period,فترة الفوترة
+Payments received,الدفعات المستلمة
+Number of payments,عدد الدفعات
+Next payment,الدفعة التالية
+Open renewal order ID,معرّف طلب التجديد المفتوح
+Last email,آخر بريد
+Created,تاريخ الإنشاء
+Your subscription has expired,انتهى اشتراكك
+Your crypto subscription #%id (%product) has expired because the renewal was not paid.,انتهى اشتراكك بالعملات المشفرة رقم %id (%product) لأن التجديد لم يُدفع.
+You can subscribe again from the store at any time.,يمكنك الاشتراك مجددًا من المتجر في أي وقت.
+Manage your subscriptions,إدارة اشتراكاتك
+Your subscription renewal is ready to pay,تجديد اشتراكك جاهز للدفع
+Your crypto subscription #%id (%product) renews on %due_date.,يتجدد اشتراكك بالعملات المشفرة رقم %id (%product) في %due_date.
+Renewal order %order: %amount.,طلب التجديد %order: %amount.
+Pay in crypto from the button below. Nothing is taken from your wallet automatically.,ادفع بالعملات المشفرة من الزر أدناه. لا يُسحب أي مبلغ من محفظتك تلقائيًا.
+Pay now,ادفع الآن
+Pay by %pay_by to keep the subscription active.,ادفع قبل %pay_by لإبقاء الاشتراك فعالًا.
+Reminder: your subscription renewal is waiting for payment,تذكير: تجديد اشتراكك بانتظار الدفع
+The renewal of your crypto subscription #%id (%product) is not paid yet.,لم يُدفع بعد تجديد اشتراكك بالعملات المشفرة رقم %id (%product).
+Your subscription is suspended,تم إيقاف اشتراكك
+Your crypto subscription #%id (%product) is suspended because the renewal was not paid.,تم إيقاف اشتراكك بالعملات المشفرة رقم %id (%product) لأن التجديد لم يُدفع.
+Pay the renewal by %expires to reactivate it.,ادفع التجديد قبل %expires لإعادة تفعيله.
+You have no crypto subscriptions yet.,ليس لديك أي اشتراكات بالعملات المشفرة بعد.
+Subscription,الاشتراك
+Price,السعر
+Actions,الإجراءات
+%1 of %2 payments,%1 من %2 دفعات
+Active until %1,نشط حتى %1
+Pay by %1 to keep the subscription active.,ادفع قبل %1 لإبقاء الاشتراك فعالًا.
+Cancel this subscription?,هل تريد إلغاء هذا الاشتراك؟
+Cancel subscription,إلغاء الاشتراك

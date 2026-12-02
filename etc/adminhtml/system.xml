@@ -1,0 +1,75 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright Blokbay. Licensed under the MIT License, see LICENSE.txt.
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <tab id="blokbay" translate="label" sortOrder="400">
+            <label>Blokbay</label>
+        </tab>
+        <section id="blokbay_subscriptions" translate="label" sortOrder="20" showInDefault="1" showInWebsite="1"
+                 showInStore="0">
+            <label>Crypto subscriptions</label>
+            <tab>blokbay</tab>
+            <resource>Blokbay_Subscriptions::config</resource>
+            <group id="general" translate="label comment" sortOrder="10" showInDefault="1" showInWebsite="1">
+                <label>Renewals</label>
+                <comment>Products in subscription are paid in crypto, one period in advance. At every renewal the customer gets a renewal order and an email with a Pay now link: nothing is ever taken from the wallet automatically. Payments use the keys of the "Crypto (Blokbay)" payment method and its webhook URL (one webhook for all Blokbay modules).</comment>
+                <field id="active" translate="label" type="select" sortOrder="1" showInDefault="1" showInWebsite="1">
+                    <label>Enabled</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="invoice_days" translate="label comment" type="text" sortOrder="10" showInDefault="1"
+                       showInWebsite="1">
+                    <label>Days before the due date to send the renewal</label>
+                    <comment>The renewal order and the Pay now link are created this many days before the due date.</comment>
+                    <validate>validate-digits validate-zero-or-greater</validate>
+                </field>
+                <field id="reminder_days" translate="label comment" type="text" sortOrder="20" showInDefault="1"
+                       showInWebsite="1">
+                    <label>Reminders (days after the due date)</label>
+                    <comment>Comma separated, for example 0,3. Only days before the suspension are used.</comment>
+                </field>
+                <field id="grace_days" translate="label comment" type="text" sortOrder="30" showInDefault="1"
+                       showInWebsite="1">
+                    <label>Grace period (days)</label>
+                    <comment>After the due date plus these days an unpaid subscription is suspended.</comment>
+                    <validate>validate-digits validate-zero-or-greater</validate>
+                </field>
+                <field id="expire_days" translate="label comment" type="text" sortOrder="40" showInDefault="1"
+                       showInWebsite="1">
+                    <label>Days from the suspension to the expiry</label>
+                    <comment>A suspended subscription that is still unpaid expires after these days and its renewal order is cancelled.</comment>
+                    <validate>validate-digits validate-zero-or-greater</validate>
+                </field>
+                <field id="identity" translate="label" type="select" sortOrder="50" showInDefault="1" showInWebsite="1">
+                    <label>Email sender</label>
+                    <source_model>Magento\Config\Model\Config\Source\Email\Identity</source_model>
+                </field>
+                <field id="invoice_template" translate="label" type="select" sortOrder="60" showInDefault="1"
+                       showInWebsite="1">
+                    <label>Renewal email template</label>
+                    <source_model>Magento\Config\Model\Config\Source\Email\Template</source_model>
+                </field>
+                <field id="reminder_template" translate="label" type="select" sortOrder="70" showInDefault="1"
+                       showInWebsite="1">
+                    <label>Reminder email template</label>
+                    <source_model>Magento\Config\Model\Config\Source\Email\Template</source_model>
+                </field>
+                <field id="suspended_template" translate="label" type="select" sortOrder="80" showInDefault="1"
+                       showInWebsite="1">
+                    <label>Suspension email template</label>
+                    <source_model>Magento\Config\Model\Config\Source\Email\Template</source_model>
+                </field>
+                <field id="expired_template" translate="label" type="select" sortOrder="90" showInDefault="1"
+                       showInWebsite="1">
+                    <label>Expiry email template</label>
+                    <source_model>Magento\Config\Model\Config\Source\Email\Template</source_model>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>

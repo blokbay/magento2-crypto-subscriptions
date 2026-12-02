@@ -1,0 +1,13 @@
+<?php
+/**
+ * Copyright Blokbay. Licensed under the MIT License, see LICENSE.txt.
+ */
+/** @var \Magento\Catalog\Block\Product\View $block */
+/** @var \Magento\Framework\Escaper $escaper */
+/** @var \Blokbay\Subscriptions\ViewModel\Terms $terms */
+$terms = $block->getData('terms');
+$text = $terms ? $terms->text($block->getProduct()) : '';
+?>
+<?php if ($text !== ''): ?>
+    <div class="message info blokbay-subscription-terms"><span><?= $escaper->escapeHtml($text) ?></span></div>
+<?php endif; ?>

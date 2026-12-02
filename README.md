@@ -1,0 +1,36 @@
+# Blokbay Crypto Subscriptions for Magento 2 (2.4.6 to 2.4.9)
+
+**All Blokbay crypto payment plugins and guides: https://blokbay.com/crypto-payment-gateway#plugins**
+
+Sell weekly, monthly or yearly subscriptions paid in crypto: USDT, USDC, ETH, BTC and SOL. Every renewal goes from the customer straight to your wallet, the moment it is paid; Blokbay never holds the funds, no documents are needed and the fee is a fixed 1% per payment, with no monthly cost.
+
+Nothing is ever taken from the customer's wallet automatically and no new smart contract is involved: at each renewal the module creates a renewal order and emails a **Pay now** link that always opens a valid Blokbay payment.
+
+Package `blokbay/module-crypto-subscriptions`, module `Blokbay_Subscriptions`, license MIT (see LICENSE.txt). Requires the Blokbay payment module `blokbay/module-payment` (1.2 or later), which holds the keys and the webhook.
+
+## Install
+Composer: `composer require blokbay/module-crypto-subscriptions`, or copy this folder to `app/code/Blokbay/Subscriptions` (with `Blokbay/Payment` next to it). Then:
+
+    bin/magento module:enable Blokbay_Subscriptions
+    bin/magento setup:upgrade
+    bin/magento setup:di:compile
+    bin/magento cache:flush
+
+The Magento cron must run (the renewal check runs every hour).
+
+## Configure
+1. Set up the payment method **Crypto (Blokbay)** (keys and webhook URL `https://your-store/blokbay/webhook/index`). One webhook URL serves all Blokbay modules.
+2. Stores > Configuration > Blokbay > **Crypto subscriptions**: days before the due date to send the renewal (default 3), reminders after the due date (default 0,3), grace period (default 7 days), days from the suspension to the expiry (default 14), email sender and templates.
+3. Edit a simple, virtual or downloadable product, group **Blokbay Crypto Subscription**: *Sell as a crypto subscription* = Yes, billing period (week, month, year) and number of payments (0 = until cancelled). The product page shows the terms.
+
+## How it works
+- A cart with a subscription can be paid only with Blokbay and needs a customer account (no guest checkout).
+- When the first order is paid (webhook of the payment module), one subscription starts for each product in subscription. Months keep the day of the first payment (31 January, 28/29 February, 31 March).
+- Before each due date the hourly check places a renewal order (same product, quantity, price, addresses and shipping method; stock is not taken again) and emails the Pay now link (`blokbaysubs/pay/index`, signed, works without logging in). If a Blokbay payment link expires, the renewal order stays open and the next click creates a new payment.
+- Unpaid: reminders, then *Suspended* after the grace period, then *Expired* (renewal order cancelled). Paid while suspended: reactivated from the payment date. Paid without webhook: the hourly check asks the API.
+- My account > **Crypto subscriptions**: status, next payment, Pay now, cancel (active until the end of the period already paid).
+- Sales > **Crypto subscriptions**: grid with filters, export and mass cancel.
+- Command line: `bin/magento blokbay:subscriptions:run [--time=<unix>] [--subscription=<id>]`.
+
+## Changelog
+- 1.0.0: first version.

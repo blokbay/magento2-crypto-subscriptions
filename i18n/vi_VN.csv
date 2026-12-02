@@ -1,0 +1,96 @@
+every week,mỗi tuần
+every month,mỗi tháng
+every year,mỗi năm
+This subscription cannot be cancelled.,Không thể hủy gói đăng ký này.
+Subscription cancelled: it stays active until the end of the period already paid.,Đã hủy gói đăng ký: gói vẫn hoạt động đến hết kỳ đã thanh toán.
+Subscription cancelled.,Đã hủy gói đăng ký.
+Crypto subscriptions,Gói đăng ký crypto
+%1 subscription(s) cancelled.,Đã hủy %1 gói đăng ký.
+Payment received: your subscription is renewed. Thank you!,Đã nhận thanh toán: gói đăng ký của bạn đã được gia hạn. Cảm ơn bạn!
+We are waiting for the confirmation of your payment on the blockchain. This page updates in a few minutes.,Chúng tôi đang chờ xác nhận thanh toán của bạn trên blockchain. Trang này sẽ cập nhật sau vài phút.
+This payment link is not valid.,Liên kết thanh toán này không hợp lệ.
+This renewal is already paid. Thank you!,Lần gia hạn này đã được thanh toán. Cảm ơn bạn!
+This renewal can no longer be paid.,Không thể thanh toán lần gia hạn này nữa.
+The crypto payment could not be created. Please try again in a few minutes.,Không thể tạo khoản thanh toán crypto. Vui lòng thử lại sau vài phút.
+The first order of the subscription no longer exists.,Đơn hàng đầu tiên của gói đăng ký không còn tồn tại.
+The product of the subscription cannot be added to the order: %1,Không thể thêm sản phẩm của gói đăng ký vào đơn hàng: %1
+No shipping method is available for the renewal order.,Không có phương thức vận chuyển cho đơn gia hạn.
+The renewal order could not be placed.,Không thể tạo đơn gia hạn.
+Crypto subscription #%1 started. Next payment: %2.,Gói đăng ký crypto #%1 đã bắt đầu. Thanh toán tiếp theo: %2.
+Crypto subscription #%1 renewed. Next payment: %2.,Gói đăng ký crypto #%1 đã được gia hạn. Thanh toán tiếp theo: %2.
+Payment reminder sent to the customer.,Đã gửi nhắc nhở thanh toán cho khách hàng.
+"Blokbay: renewal not paid, the crypto subscription has expired.","Blokbay: chưa thanh toán gia hạn, gói đăng ký crypto đã hết hạn."
+Crypto subscription cancelled: renewal no longer due.,Gói đăng ký crypto đã bị hủy: không còn phải thanh toán gia hạn.
+Renewal order of crypto subscription #%1. Payment link sent to the customer.,Đơn gia hạn của gói đăng ký crypto #%1. Đã gửi liên kết thanh toán cho khách hàng.
+Every week,Mỗi tuần
+Every month,Mỗi tháng
+Every year,Mỗi năm
+Active,Đang hoạt động
+Cancelled at the end of the period,Hủy khi hết kỳ
+Suspended,Tạm ngưng
+Cancelled,Đã hủy
+Expired,Đã hết hạn
+Ended,Đã kết thúc
+Please sign in or create an account to buy a subscription.,Vui lòng đăng nhập hoặc tạo tài khoản để mua gói đăng ký.
+"Crypto subscription, billed every week.","Gói đăng ký bằng tiền mã hóa, tính phí mỗi tuần."
+"Crypto subscription, billed every month.","Gói đăng ký bằng tiền mã hóa, tính phí mỗi tháng."
+"Crypto subscription, billed every year.","Gói đăng ký bằng tiền mã hóa, tính phí mỗi năm."
+%1 payments in total.,Tổng cộng %1 lần thanh toán.
+Each renewal is paid in crypto from the Pay now link: nothing is taken from your wallet automatically.,Mỗi lần gia hạn được thanh toán bằng tiền mã hóa qua liên kết Thanh toán ngay: không có khoản nào bị trừ tự động khỏi ví của bạn.
+Blokbay,Blokbay
+Renewals,Gia hạn
+"Products in subscription are paid in crypto, one period in advance. At every renewal the customer gets a renewal order and an email with a Pay now link: nothing is ever taken from the wallet automatically. Payments use the keys of the ""Crypto (Blokbay)"" payment method and its webhook URL (one webhook for all Blokbay modules).","Sản phẩm đăng ký được thanh toán bằng tiền mã hóa, trả trước một kỳ. Mỗi lần gia hạn khách hàng nhận một đơn gia hạn và email có liên kết Thanh toán ngay: không bao giờ tự động trừ tiền từ ví. Thanh toán dùng khóa của phương thức ""Crypto (Blokbay)"" và URL webhook của nó (một webhook cho mọi mô-đun Blokbay)."
+Enabled,Bật
+Days before the due date to send the renewal,Số ngày trước hạn để gửi gia hạn
+The renewal order and the Pay now link are created this many days before the due date.,Đơn gia hạn và liên kết Thanh toán ngay được tạo trước hạn bấy nhiêu ngày.
+Reminders (days after the due date),Nhắc nhở (số ngày sau hạn)
+"Comma separated, for example 0,3. Only days before the suspension are used.","Cách nhau bằng dấu phẩy, ví dụ 0,3. Chỉ dùng các ngày trước khi tạm ngưng."
+Grace period (days),Thời gian ân hạn (ngày)
+After the due date plus these days an unpaid subscription is suspended.,"Sau hạn cộng thêm số ngày này, gói chưa thanh toán sẽ bị tạm ngưng."
+Days from the suspension to the expiry,Số ngày từ tạm ngưng đến hết hạn
+A suspended subscription that is still unpaid expires after these days and its renewal order is cancelled.,Gói đang tạm ngưng mà vẫn chưa thanh toán sẽ hết hạn sau số ngày này và đơn gia hạn bị hủy.
+Email sender,Người gửi email
+Renewal email template,Mẫu email gia hạn
+Reminder email template,Mẫu email nhắc nhở
+Suspension email template,Mẫu email tạm ngưng
+Expiry email template,Mẫu email hết hạn
+Cancel the selected subscriptions? Running periods stay active until their end.,Hủy các gói đăng ký đã chọn? Các kỳ đang chạy vẫn hoạt động đến khi kết thúc.
+Cancel subscriptions,Hủy gói đăng ký
+ID,ID
+Status,Trạng thái
+Customer email,Email khách hàng
+Product,Sản phẩm
+Unit price,Đơn giá
+Quantity,Số lượng
+Currency,Tiền tệ
+Billing period,Chu kỳ thanh toán
+Payments received,Thanh toán đã nhận
+Number of payments,Số lần thanh toán
+Next payment,Thanh toán tiếp theo
+Open renewal order ID,ID đơn gia hạn đang mở
+Last email,Email gần nhất
+Created,Ngày tạo
+Your subscription has expired,Gói đăng ký của bạn đã hết hạn
+Your crypto subscription #%id (%product) has expired because the renewal was not paid.,Gói đăng ký tiền mã hóa #%id (%product) của bạn đã hết hạn vì lần gia hạn chưa được thanh toán.
+You can subscribe again from the store at any time.,Bạn có thể đăng ký lại từ cửa hàng bất cứ lúc nào.
+Manage your subscriptions,Quản lý gói đăng ký
+Your subscription renewal is ready to pay,Lần gia hạn gói đăng ký của bạn đã sẵn sàng để thanh toán
+Your crypto subscription #%id (%product) renews on %due_date.,Gói đăng ký tiền mã hóa #%id (%product) của bạn gia hạn vào %due_date.
+Renewal order %order: %amount.,Đơn gia hạn %order: %amount.
+Pay in crypto from the button below. Nothing is taken from your wallet automatically.,Thanh toán bằng tiền mã hóa qua nút bên dưới. Không có khoản nào bị trừ tự động khỏi ví của bạn.
+Pay now,Thanh toán ngay
+Pay by %pay_by to keep the subscription active.,Thanh toán trước %pay_by để giữ gói đăng ký hoạt động.
+Reminder: your subscription renewal is waiting for payment,Nhắc nhở: lần gia hạn gói đăng ký đang chờ thanh toán
+The renewal of your crypto subscription #%id (%product) is not paid yet.,Lần gia hạn gói đăng ký tiền mã hóa #%id (%product) của bạn chưa được thanh toán.
+Your subscription is suspended,Gói đăng ký của bạn đã bị tạm ngưng
+Your crypto subscription #%id (%product) is suspended because the renewal was not paid.,Gói đăng ký tiền mã hóa #%id (%product) của bạn bị tạm ngưng vì lần gia hạn chưa được thanh toán.
+Pay the renewal by %expires to reactivate it.,Thanh toán gia hạn trước %expires để kích hoạt lại.
+You have no crypto subscriptions yet.,Bạn chưa có gói đăng ký crypto nào.
+Subscription,Gói đăng ký
+Price,Giá
+Actions,Thao tác
+%1 of %2 payments,%1 trên %2 lần thanh toán
+Active until %1,Hiệu lực đến %1
+Pay by %1 to keep the subscription active.,Thanh toán trước %1 để giữ gói đăng ký hoạt động.
+Cancel this subscription?,Hủy gói đăng ký này?
+Cancel subscription,Hủy gói đăng ký

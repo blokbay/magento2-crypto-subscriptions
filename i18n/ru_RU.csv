@@ -1,0 +1,96 @@
+every week,каждую неделю
+every month,каждый месяц
+every year,каждый год
+This subscription cannot be cancelled.,Эту подписку нельзя отменить.
+Subscription cancelled: it stays active until the end of the period already paid.,Подписка отменена: она действует до конца уже оплаченного периода.
+Subscription cancelled.,Подписка отменена.
+Crypto subscriptions,Криптоподписки
+%1 subscription(s) cancelled.,Отменено подписок: %1.
+Payment received: your subscription is renewed. Thank you!,Платёж получен: подписка продлена. Спасибо!
+We are waiting for the confirmation of your payment on the blockchain. This page updates in a few minutes.,Ждём подтверждения вашего платежа в блокчейне. Страница обновится через несколько минут.
+This payment link is not valid.,Эта ссылка на оплату недействительна.
+This renewal is already paid. Thank you!,Это продление уже оплачено. Спасибо!
+This renewal can no longer be paid.,Это продление больше нельзя оплатить.
+The crypto payment could not be created. Please try again in a few minutes.,Не удалось создать криптоплатёж. Попробуй ещё раз через несколько минут.
+The first order of the subscription no longer exists.,Первый заказ подписки больше не существует.
+The product of the subscription cannot be added to the order: %1,Товар подписки нельзя добавить в заказ: %1
+No shipping method is available for the renewal order.,Для заказа продления нет доступного способа доставки.
+The renewal order could not be placed.,Не удалось создать заказ продления.
+Crypto subscription #%1 started. Next payment: %2.,Криптоподписка #%1 оформлена. Следующий платёж: %2.
+Crypto subscription #%1 renewed. Next payment: %2.,Криптоподписка #%1 продлена. Следующий платёж: %2.
+Payment reminder sent to the customer.,Напоминание об оплате отправлено клиенту.
+"Blokbay: renewal not paid, the crypto subscription has expired.","Blokbay: продление не оплачено, срок криптоподписки истёк."
+Crypto subscription cancelled: renewal no longer due.,Криптоподписка отменена: продление больше не требуется.
+Renewal order of crypto subscription #%1. Payment link sent to the customer.,Заказ на продление криптоподписки #%1. Ссылка на оплату отправлена клиенту.
+Every week,Каждую неделю
+Every month,Каждый месяц
+Every year,Каждый год
+Active,Активна
+Cancelled at the end of the period,Отменена с конца периода
+Suspended,Приостановлена
+Cancelled,Отменена
+Expired,Истекла
+Ended,Завершена
+Please sign in or create an account to buy a subscription.,"Войдите или создайте аккаунт, чтобы оформить подписку."
+"Crypto subscription, billed every week.","Подписка в криптовалюте, оплата каждую неделю."
+"Crypto subscription, billed every month.","Подписка в криптовалюте, оплата каждый месяц."
+"Crypto subscription, billed every year.","Подписка в криптовалюте, оплата каждый год."
+%1 payments in total.,Всего платежей: %1.
+Each renewal is paid in crypto from the Pay now link: nothing is taken from your wallet automatically.,Каждое продление оплачивается в криптовалюте по ссылке «Оплатить сейчас»: с вашего кошелька ничего не списывается автоматически.
+Blokbay,Blokbay
+Renewals,Продления
+"Products in subscription are paid in crypto, one period in advance. At every renewal the customer gets a renewal order and an email with a Pay now link: nothing is ever taken from the wallet automatically. Payments use the keys of the ""Crypto (Blokbay)"" payment method and its webhook URL (one webhook for all Blokbay modules).",Товары по подписке оплачиваются в криптовалюте на один период вперёд. При каждом продлении покупатель получает заказ продления и письмо со ссылкой «Оплатить сейчас»: с кошелька ничего не списывается автоматически. Платежи используют ключи способа оплаты «Crypto (Blokbay)» и его URL вебхука (один вебхук для всех модулей Blokbay).
+Enabled,Включено
+Days before the due date to send the renewal,За сколько дней до срока отправлять продление
+The renewal order and the Pay now link are created this many days before the due date.,Заказ продления и ссылка «Оплатить сейчас» создаются за указанное число дней до срока.
+Reminders (days after the due date),Напоминания (дни после срока)
+"Comma separated, for example 0,3. Only days before the suspension are used.","Через запятую, например 0,3. Используются только дни до приостановки."
+Grace period (days),Льготный период (дни)
+After the due date plus these days an unpaid subscription is suspended.,После срока плюс эти дни неоплаченная подписка приостанавливается.
+Days from the suspension to the expiry,Дней от приостановки до окончания
+A suspended subscription that is still unpaid expires after these days and its renewal order is cancelled.,"Приостановленная и неоплаченная подписка заканчивается через эти дни, а её заказ продления отменяется."
+Email sender,Отправитель писем
+Renewal email template,Шаблон письма о продлении
+Reminder email template,Шаблон письма-напоминания
+Suspension email template,Шаблон письма о приостановке
+Expiry email template,Шаблон письма об окончании
+Cancel the selected subscriptions? Running periods stay active until their end.,Отменить выбранные подписки? Текущие периоды действуют до своего окончания.
+Cancel subscriptions,Отменить подписки
+ID,ID
+Status,Статус
+Customer email,Email покупателя
+Product,Товар
+Unit price,Цена за единицу
+Quantity,Количество
+Currency,Валюта
+Billing period,Период оплаты
+Payments received,Получено платежей
+Number of payments,Количество платежей
+Next payment,Следующий платёж
+Open renewal order ID,ID открытого заказа продления
+Last email,Последнее письмо
+Created,Создано
+Your subscription has expired,Ваша подписка закончилась
+Your crypto subscription #%id (%product) has expired because the renewal was not paid.,"Ваша криптоподписка № %id (%product) закончилась, потому что продление не было оплачено."
+You can subscribe again from the store at any time.,Вы можете снова оформить подписку в магазине в любое время.
+Manage your subscriptions,Управлять подписками
+Your subscription renewal is ready to pay,Продление вашей подписки готово к оплате
+Your crypto subscription #%id (%product) renews on %due_date.,Ваша криптоподписка № %id (%product) продлевается %due_date.
+Renewal order %order: %amount.,Заказ продления %order: %amount.
+Pay in crypto from the button below. Nothing is taken from your wallet automatically.,Оплатите в криптовалюте кнопкой ниже. С вашего кошелька ничего не списывается автоматически.
+Pay now,Оплатить сейчас
+Pay by %pay_by to keep the subscription active.,"Оплатите до %pay_by, чтобы подписка оставалась активной."
+Reminder: your subscription renewal is waiting for payment,Напоминание: продление подписки ждёт оплаты
+The renewal of your crypto subscription #%id (%product) is not paid yet.,Продление вашей криптоподписки № %id (%product) ещё не оплачено.
+Your subscription is suspended,Ваша подписка приостановлена
+Your crypto subscription #%id (%product) is suspended because the renewal was not paid.,"Ваша криптоподписка № %id (%product) приостановлена, потому что продление не оплачено."
+Pay the renewal by %expires to reactivate it.,"Оплатите продление до %expires, чтобы возобновить подписку."
+You have no crypto subscriptions yet.,У тебя пока нет криптоподписок.
+Subscription,Подписка
+Price,Цена
+Actions,Действия
+%1 of %2 payments,%1 из %2 платежей
+Active until %1,Активна до %1
+Pay by %1 to keep the subscription active.,"Оплатите до %1, чтобы подписка оставалась активной."
+Cancel this subscription?,Отменить эту подписку?
+Cancel subscription,Отменить подписку

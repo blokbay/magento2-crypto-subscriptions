@@ -1,0 +1,96 @@
+every week,每周
+every month,每月
+every year,每年
+This subscription cannot be cancelled.,无法取消此订阅。
+Subscription cancelled: it stays active until the end of the period already paid.,订阅已取消：在已付费周期结束前仍然有效。
+Subscription cancelled.,订阅已取消。
+Crypto subscriptions,加密货币订阅
+%1 subscription(s) cancelled.,已取消 %1 个订阅。
+Payment received: your subscription is renewed. Thank you!,已收到付款：您的订阅已续订。谢谢！
+We are waiting for the confirmation of your payment on the blockchain. This page updates in a few minutes.,我们正在等待您的付款在区块链上确认。本页面将在几分钟内更新。
+This payment link is not valid.,此付款链接无效。
+This renewal is already paid. Thank you!,此续订已付款。谢谢！
+This renewal can no longer be paid.,此续订已无法付款。
+The crypto payment could not be created. Please try again in a few minutes.,无法创建加密货币付款。请几分钟后重试。
+The first order of the subscription no longer exists.,该订阅的首个订单已不存在。
+The product of the subscription cannot be added to the order: %1,无法将订阅商品加入订单：%1
+No shipping method is available for the renewal order.,续订订单没有可用的配送方式。
+The renewal order could not be placed.,无法创建续订订单。
+Crypto subscription #%1 started. Next payment: %2.,加密货币订阅 #%1 已开始。下次付款：%2。
+Crypto subscription #%1 renewed. Next payment: %2.,加密货币订阅 #%1 已续订。下次付款：%2。
+Payment reminder sent to the customer.,付款提醒已发送给客户。
+"Blokbay: renewal not paid, the crypto subscription has expired.",Blokbay：续订未付款，加密货币订阅已过期。
+Crypto subscription cancelled: renewal no longer due.,加密货币订阅已取消：无需再续订付款。
+Renewal order of crypto subscription #%1. Payment link sent to the customer.,加密货币订阅 #%1 的续订订单。付款链接已发送给客户。
+Every week,每周
+Every month,每月
+Every year,每年
+Active,有效
+Cancelled at the end of the period,周期结束时取消
+Suspended,已暂停
+Cancelled,已取消
+Expired,已过期
+Ended,已结束
+Please sign in or create an account to buy a subscription.,请登录或注册账户以购买订阅。
+"Crypto subscription, billed every week.",加密货币订阅，每周计费。
+"Crypto subscription, billed every month.",加密货币订阅，每月计费。
+"Crypto subscription, billed every year.",加密货币订阅，每年计费。
+%1 payments in total.,共 %1 次付款。
+Each renewal is paid in crypto from the Pay now link: nothing is taken from your wallet automatically.,每次续订都通过“立即付款”链接用加密货币支付：不会从您的钱包自动扣款。
+Blokbay,Blokbay
+Renewals,续订
+"Products in subscription are paid in crypto, one period in advance. At every renewal the customer gets a renewal order and an email with a Pay now link: nothing is ever taken from the wallet automatically. Payments use the keys of the ""Crypto (Blokbay)"" payment method and its webhook URL (one webhook for all Blokbay modules).",订阅商品以加密货币支付，提前支付一个周期。每次续订时，顾客会收到续订订单和带有“立即付款”链接的邮件：绝不会从钱包自动扣款。付款使用“Crypto (Blokbay)”支付方式的密钥及其 Webhook 地址（所有 Blokbay 模块共用一个 Webhook）。
+Enabled,启用
+Days before the due date to send the renewal,到期前几天发送续订
+The renewal order and the Pay now link are created this many days before the due date.,续订订单和“立即付款”链接会在到期前这么多天创建。
+Reminders (days after the due date),提醒（到期后天数）
+"Comma separated, for example 0,3. Only days before the suspension are used.","用逗号分隔，例如 0,3。只使用暂停前的天数。"
+Grace period (days),宽限期（天）
+After the due date plus these days an unpaid subscription is suspended.,到期日加上这些天后，未付款的订阅将被暂停。
+Days from the suspension to the expiry,从暂停到失效的天数
+A suspended subscription that is still unpaid expires after these days and its renewal order is cancelled.,暂停后仍未付款的订阅在这些天后失效，其续订订单将被取消。
+Email sender,邮件发件人
+Renewal email template,续订邮件模板
+Reminder email template,提醒邮件模板
+Suspension email template,暂停邮件模板
+Expiry email template,失效邮件模板
+Cancel the selected subscriptions? Running periods stay active until their end.,取消所选订阅？进行中的周期在结束前仍然有效。
+Cancel subscriptions,取消订阅
+ID,ID
+Status,状态
+Customer email,顾客邮箱
+Product,商品
+Unit price,单价
+Quantity,数量
+Currency,货币
+Billing period,计费周期
+Payments received,已收付款
+Number of payments,付款次数
+Next payment,下次付款
+Open renewal order ID,未结续订订单 ID
+Last email,最近一封邮件
+Created,创建时间
+Your subscription has expired,您的订阅已失效
+Your crypto subscription #%id (%product) has expired because the renewal was not paid.,您的加密货币订阅 #%id（%product）因续订未付款而失效。
+You can subscribe again from the store at any time.,您可以随时在商店重新订阅。
+Manage your subscriptions,管理您的订阅
+Your subscription renewal is ready to pay,您的订阅续订已可付款
+Your crypto subscription #%id (%product) renews on %due_date.,您的加密货币订阅 #%id（%product）将于 %due_date 续订。
+Renewal order %order: %amount.,续订订单 %order：%amount。
+Pay in crypto from the button below. Nothing is taken from your wallet automatically.,请通过下方按钮用加密货币付款。不会从您的钱包自动扣款。
+Pay now,立即付款
+Pay by %pay_by to keep the subscription active.,请在 %pay_by 前付款以保持订阅有效。
+Reminder: your subscription renewal is waiting for payment,提醒：您的订阅续订正在等待付款
+The renewal of your crypto subscription #%id (%product) is not paid yet.,您的加密货币订阅 #%id（%product）的续订尚未付款。
+Your subscription is suspended,您的订阅已暂停
+Your crypto subscription #%id (%product) is suspended because the renewal was not paid.,您的加密货币订阅 #%id（%product）因续订未付款已暂停。
+Pay the renewal by %expires to reactivate it.,请在 %expires 前支付续订以重新激活。
+You have no crypto subscriptions yet.,你还没有加密货币订阅。
+Subscription,订阅
+Price,价格
+Actions,操作
+%1 of %2 payments,第 %1 / %2 次付款
+Active until %1,有效期至 %1
+Pay by %1 to keep the subscription active.,请在 %1 前付款以保持订阅有效。
+Cancel this subscription?,要取消此订阅吗？
+Cancel subscription,取消订阅

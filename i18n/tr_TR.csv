@@ -1,0 +1,96 @@
+every week,her hafta
+every month,her ay
+every year,her yıl
+This subscription cannot be cancelled.,Bu abonelik iptal edilemez.
+Subscription cancelled: it stays active until the end of the period already paid.,Abonelik iptal edildi: ödenmiş dönemin sonuna kadar etkin kalır.
+Subscription cancelled.,Abonelik iptal edildi.
+Crypto subscriptions,Kripto abonelikler
+%1 subscription(s) cancelled.,%1 abonelik iptal edildi.
+Payment received: your subscription is renewed. Thank you!,Ödeme alındı: aboneliğiniz yenilendi. Teşekkürler!
+We are waiting for the confirmation of your payment on the blockchain. This page updates in a few minutes.,Ödemenizin blokzincirde onaylanmasını bekliyoruz. Bu sayfa birkaç dakika içinde güncellenir.
+This payment link is not valid.,Bu ödeme bağlantısı geçerli değil.
+This renewal is already paid. Thank you!,Bu yenileme zaten ödendi. Teşekkürler!
+This renewal can no longer be paid.,Bu yenileme artık ödenemez.
+The crypto payment could not be created. Please try again in a few minutes.,Kripto ödeme oluşturulamadı. Lütfen birkaç dakika sonra tekrar dene.
+The first order of the subscription no longer exists.,Aboneliğin ilk siparişi artık mevcut değil.
+The product of the subscription cannot be added to the order: %1,Abonelik ürünü siparişe eklenemiyor: %1
+No shipping method is available for the renewal order.,Yenileme siparişi için kullanılabilir kargo yöntemi yok.
+The renewal order could not be placed.,Yenileme siparişi oluşturulamadı.
+Crypto subscription #%1 started. Next payment: %2.,Kripto abonelik #%1 başladı. Sonraki ödeme: %2.
+Crypto subscription #%1 renewed. Next payment: %2.,Kripto abonelik #%1 yenilendi. Sonraki ödeme: %2.
+Payment reminder sent to the customer.,Ödeme hatırlatması müşteriye gönderildi.
+"Blokbay: renewal not paid, the crypto subscription has expired.","Blokbay: yenileme ödenmedi, kripto aboneliğin süresi doldu."
+Crypto subscription cancelled: renewal no longer due.,Kripto abonelik iptal edildi: yenileme artık gerekli değil.
+Renewal order of crypto subscription #%1. Payment link sent to the customer.,Kripto abonelik #%1 yenileme siparişi. Ödeme bağlantısı müşteriye gönderildi.
+Every week,Her hafta
+Every month,Her ay
+Every year,Her yıl
+Active,Aktif
+Cancelled at the end of the period,Dönem sonunda iptal
+Suspended,Askıya alındı
+Cancelled,İptal edildi
+Expired,Süresi doldu
+Ended,Sona erdi
+Please sign in or create an account to buy a subscription.,Abonelik satın almak için giriş yapın veya hesap oluşturun.
+"Crypto subscription, billed every week.","Kripto abonelik, her hafta faturalandırılır."
+"Crypto subscription, billed every month.","Kripto abonelik, her ay faturalandırılır."
+"Crypto subscription, billed every year.","Kripto abonelik, her yıl faturalandırılır."
+%1 payments in total.,Toplam %1 ödeme.
+Each renewal is paid in crypto from the Pay now link: nothing is taken from your wallet automatically.,Her yenileme Şimdi öde bağlantısından kriptoyla ödenir: cüzdanınızdan otomatik olarak hiçbir şey çekilmez.
+Blokbay,Blokbay
+Renewals,Yenilemeler
+"Products in subscription are paid in crypto, one period in advance. At every renewal the customer gets a renewal order and an email with a Pay now link: nothing is ever taken from the wallet automatically. Payments use the keys of the ""Crypto (Blokbay)"" payment method and its webhook URL (one webhook for all Blokbay modules).","Abonelik ürünleri kriptoyla, bir dönem peşin ödenir. Her yenilemede müşteri bir yenileme siparişi ve Şimdi öde bağlantılı bir e-posta alır: cüzdandan asla otomatik çekim yapılmaz. Ödemeler ""Crypto (Blokbay)"" ödeme yönteminin anahtarlarını ve webhook URL'sini kullanır (tüm Blokbay modülleri için tek webhook)."
+Enabled,Etkin
+Days before the due date to send the renewal,Yenilemenin vadeden kaç gün önce gönderileceği
+The renewal order and the Pay now link are created this many days before the due date.,Yenileme siparişi ve Şimdi öde bağlantısı vadeden bu kadar gün önce oluşturulur.
+Reminders (days after the due date),Hatırlatmalar (vadeden sonraki günler)
+"Comma separated, for example 0,3. Only days before the suspension are used.","Virgülle ayırın, örneğin 0,3. Yalnızca askıya almadan önceki günler kullanılır."
+Grace period (days),Ek süre (gün)
+After the due date plus these days an unpaid subscription is suspended.,Vade artı bu günlerden sonra ödenmemiş abonelik askıya alınır.
+Days from the suspension to the expiry,Askıya almadan sona ermeye kadar gün
+A suspended subscription that is still unpaid expires after these days and its renewal order is cancelled.,Askıdaki ve hâlâ ödenmemiş abonelik bu günlerden sonra sona erer ve yenileme siparişi iptal edilir.
+Email sender,E-posta göndericisi
+Renewal email template,Yenileme e-posta şablonu
+Reminder email template,Hatırlatma e-posta şablonu
+Suspension email template,Askıya alma e-posta şablonu
+Expiry email template,Sona erme e-posta şablonu
+Cancel the selected subscriptions? Running periods stay active until their end.,Seçili abonelikler iptal edilsin mi? Devam eden dönemler sonuna kadar etkin kalır.
+Cancel subscriptions,Abonelikleri iptal et
+ID,ID
+Status,Durum
+Customer email,Müşteri e-postası
+Product,Ürün
+Unit price,Birim fiyat
+Quantity,Miktar
+Currency,Para birimi
+Billing period,Faturalama dönemi
+Payments received,Alınan ödemeler
+Number of payments,Ödeme sayısı
+Next payment,Sonraki ödeme
+Open renewal order ID,Açık yenileme siparişi ID
+Last email,Son e-posta
+Created,Oluşturulma
+Your subscription has expired,Aboneliğinizin süresi doldu
+Your crypto subscription #%id (%product) has expired because the renewal was not paid.,"#%id numaralı kripto aboneliğiniz (%product), yenileme ödenmediği için sona erdi."
+You can subscribe again from the store at any time.,Mağazadan istediğiniz zaman yeniden abone olabilirsiniz.
+Manage your subscriptions,Aboneliklerinizi yönetin
+Your subscription renewal is ready to pay,Abonelik yenilemeniz ödemeye hazır
+Your crypto subscription #%id (%product) renews on %due_date.,#%id numaralı kripto aboneliğiniz (%product) %due_date tarihinde yenilenir.
+Renewal order %order: %amount.,Yenileme siparişi %order: %amount.
+Pay in crypto from the button below. Nothing is taken from your wallet automatically.,Aşağıdaki düğmeden kriptoyla ödeyin. Cüzdanınızdan otomatik olarak hiçbir şey çekilmez.
+Pay now,Şimdi öde
+Pay by %pay_by to keep the subscription active.,Aboneliği etkin tutmak için %pay_by tarihine kadar ödeyin.
+Reminder: your subscription renewal is waiting for payment,Hatırlatma: abonelik yenilemeniz ödeme bekliyor
+The renewal of your crypto subscription #%id (%product) is not paid yet.,#%id numaralı kripto aboneliğinizin (%product) yenilemesi henüz ödenmedi.
+Your subscription is suspended,Aboneliğiniz askıya alındı
+Your crypto subscription #%id (%product) is suspended because the renewal was not paid.,"#%id numaralı kripto aboneliğiniz (%product), yenileme ödenmediği için askıya alındı."
+Pay the renewal by %expires to reactivate it.,Yeniden etkinleştirmek için yenilemeyi %expires tarihine kadar ödeyin.
+You have no crypto subscriptions yet.,Henüz kripto aboneliğin yok.
+Subscription,Abonelik
+Price,Fiyat
+Actions,İşlemler
+%1 of %2 payments,%2 ödemeden %1
+Active until %1,%1 tarihine kadar aktif
+Pay by %1 to keep the subscription active.,Aboneliği etkin tutmak için %1 tarihine kadar ödeyin.
+Cancel this subscription?,Bu abonelik iptal edilsin mi?
+Cancel subscription,Aboneliği iptal et

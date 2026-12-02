@@ -1,0 +1,67 @@
+<?php
+/**
+ * Copyright Blokbay. Licensed under the MIT License, see LICENSE.txt.
+ */
+/** @var \Blokbay\Subscriptions\Block\Account\Subscriptions $block */
+/** @var \Magento\Framework\Escaper $escaper */
+$rows = $block->getRows();
+?>
+<?php if (!$rows): ?>
+    <div class="message info empty"><span><?= $escaper->escapeHtml(__('You have no crypto subscriptions yet.')) ?></span></div>
+<?php else: ?>
+    <p><?= $escaper->escapeHtml(__('Each renewal is paid in crypto from the Pay now link: nothing is taken from your wallet automatically.')) ?></p>
+    <div class="table-wrapper blokbay-subscriptions">
+        <table class="data table" id="blokbay-subscriptions-table">
+            <caption class="table-caption"><?= $escaper->escapeHtml(__('Crypto subscriptions')) ?></caption>
+            <thead>
+            <tr>
+                <th scope="col" class="col"><?= $escaper->escapeHtml(__('Subscription')) ?></th>
+                <th scope="col" class="col"><?= $escaper->escapeHtml(__('Status')) ?></th>
+                <th scope="col" class="col"><?= $escaper->escapeHtml(__('Price')) ?></th>
+                <th scope="col" class="col"><?= $escaper->escapeHtml(__('Next payment')) ?></th>
+                <th scope="col" class="col actions"><?= $escaper->escapeHtml(__('Actions')) ?></th>
+            </tr>
+            </thead>
+            <tbody>
+            <?php foreach ($rows as $row): ?>
+                <tr data-subscription="<?= (int) $row['id'] ?>">
+                    <td class="col" data-th="<?= $escaper->escapeHtmlAttr(__('Subscription')) ?>">
+                        #<?= (int) $row['id'] ?> <?= $escaper->escapeHtml($row['name']) ?>
+                        <?php if ($row['length'] > 0): ?>
+                            <br><small><?= $escaper->escapeHtml(__('%1 of %2 payments', $row['payments'], $row['length'])) ?></small>
+                        <?php endif; ?>
+                    </td>
+                    <td class="col" data-th="<?= $escaper->escapeHtmlAttr(__('Status')) ?>">
+                        <?= $escaper->escapeHtml($row['status']) ?>
+                        <?php if ($row['ends'] !== ''): ?>
+                            <br><small><?= $escaper->escapeHtml(__('Active until %1', $row['ends'])) ?></small>
+                        <?php endif; ?>
+                    </td>
+                    <td class="col" data-th="<?= $escaper->escapeHtmlAttr(__('Price')) ?>">
+                        <?= $escaper->escapeHtml($row['price']) ?> <?= $escaper->escapeHtml($block->periodLabel($row['period'])) ?>
+                    </td>
+                    <td class="col" data-th="<?= $escaper->escapeHtmlAttr(__('Next payment')) ?>">
+                        <?= $escaper->escapeHtml($row['next'] !== '' ? $row['next'] : '-') ?>
+                        <?php if ($row['pay_by'] !== ''): ?>
+                            <br><small><?= $escaper->escapeHtml(__('Pay by %1 to keep the subscription active.', $row['pay_by'])) ?></small>
+                        <?php endif; ?>
+                    </td>
+                    <td class="col actions" data-th="<?= $escaper->escapeHtmlAttr(__('Actions')) ?>">
+                        <?php if ($row['pay_url'] !== ''): ?>
+                            <a class="action primary" href="<?= $escaper->escapeUrl($row['pay_url']) ?>"><span><?= $escaper->escapeHtml(__('Pay now')) ?></span></a>
+                        <?php endif; ?>
+                        <?php if ($row['can_cancel']): ?>
+                            <form method="post" action="<?= $escaper->escapeUrl($block->getCancelUrl()) ?>"
+                                  onsubmit="return confirm('<?= $escaper->escapeJs(__('Cancel this subscription?')) ?>');">
+                                <?= $block->getBlockHtml('formkey') ?>
+                                <input type="hidden" name="id" value="<?= (int) $row['id'] ?>">
+                                <button type="submit" class="action secondary"><span><?= $escaper->escapeHtml(__('Cancel subscription')) ?></span></button>
+                            </form>
+                        <?php endif; ?>
+                    </td>
+                </tr>
+            <?php endforeach; ?>
+            </tbody>
+        </table>
+    </div>
+<?php endif; ?>

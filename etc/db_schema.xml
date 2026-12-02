@@ -1,0 +1,80 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright Blokbay. Licensed under the MIT License, see LICENSE.txt.
+ */
+-->
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/schema.xsd">
+    <table name="blokbay_subscription" resource="default" engine="innodb" comment="Blokbay crypto subscriptions">
+        <column xsi:type="int" name="entity_id" unsigned="true" nullable="false" identity="true" comment="ID"/>
+        <column xsi:type="varchar" name="status" length="20" nullable="false" default="active" comment="Status"/>
+        <column xsi:type="int" name="customer_id" unsigned="true" nullable="true" comment="Customer ID"/>
+        <column xsi:type="varchar" name="email" length="255" nullable="false" default="" comment="Customer email"/>
+        <column xsi:type="smallint" name="store_id" unsigned="true" nullable="false" default="0" comment="Store"/>
+        <column xsi:type="int" name="product_id" unsigned="true" nullable="false" default="0" comment="Product ID"/>
+        <column xsi:type="varchar" name="sku" length="64" nullable="false" default="" comment="SKU"/>
+        <column xsi:type="varchar" name="name" length="255" nullable="false" default="" comment="Product name"/>
+        <column xsi:type="decimal" name="qty" scale="4" precision="12" unsigned="false" nullable="false" default="1"
+                comment="Quantity"/>
+        <column xsi:type="decimal" name="amount" scale="4" precision="20" unsigned="false" nullable="false"
+                default="0" comment="Unit price of each period"/>
+        <column xsi:type="varchar" name="currency" length="3" nullable="false" default="USD" comment="Currency"/>
+        <column xsi:type="varchar" name="period" length="10" nullable="false" default="month" comment="Period"/>
+        <column xsi:type="smallint" name="length" unsigned="true" nullable="false" default="0"
+                comment="Number of payments, 0 until cancelled"/>
+        <column xsi:type="smallint" name="payments" unsigned="true" nullable="false" default="0"
+                comment="Payments received"/>
+        <column xsi:type="smallint" name="anchor" unsigned="true" nullable="false" default="0"
+                comment="Day of the month kept by the calendar"/>
+        <column xsi:type="int" name="next_at" unsigned="true" nullable="false" default="0"
+                comment="Due date of the next payment (Unix time)"/>
+        <column xsi:type="int" name="renewal_order_id" unsigned="true" nullable="false" default="0"
+                comment="Open renewal order"/>
+        <column xsi:type="varchar" name="reminders" length="255" nullable="false" default="[]"
+                comment="Reminder offsets already sent (JSON)"/>
+        <column xsi:type="int" name="suspended_at" unsigned="true" nullable="false" default="0"
+                comment="Suspended since (Unix time)"/>
+        <column xsi:type="int" name="parent_order_id" unsigned="true" nullable="false" default="0"
+                comment="First order"/>
+        <column xsi:type="int" name="parent_item_id" unsigned="true" nullable="true" comment="Item of the first order"/>
+        <column xsi:type="int" name="started_at" unsigned="true" nullable="false" default="0" comment="Started"/>
+        <column xsi:type="int" name="ended_at" unsigned="true" nullable="false" default="0" comment="Ended"/>
+        <column xsi:type="varchar" name="last_notice" length="20" nullable="false" default=""
+                comment="Last email sent to the customer"/>
+        <column xsi:type="int" name="last_notice_at" unsigned="true" nullable="false" default="0"
+                comment="Time of the last email"/>
+        <column xsi:type="timestamp" name="created_at" on_update="false" nullable="false" default="CURRENT_TIMESTAMP"
+                comment="Created"/>
+        <column xsi:type="timestamp" name="updated_at" on_update="true" nullable="false" default="CURRENT_TIMESTAMP"
+                comment="Updated"/>
+        <constraint xsi:type="primary" referenceId="PRIMARY">
+            <column name="entity_id"/>
+        </constraint>
+        <constraint xsi:type="unique" referenceId="BLOKBAY_SUBSCRIPTION_PARENT_ITEM_ID">
+            <column name="parent_item_id"/>
+        </constraint>
+        <index referenceId="BLOKBAY_SUBSCRIPTION_STATUS" indexType="btree">
+            <column name="status"/>
+        </index>
+        <index referenceId="BLOKBAY_SUBSCRIPTION_CUSTOMER_ID" indexType="btree">
+            <column name="customer_id"/>
+        </index>
+    </table>
+    <table name="blokbay_subscription_order" resource="default" engine="innodb"
+           comment="Orders of Blokbay crypto subscriptions">
+        <column xsi:type="int" name="order_id" unsigned="true" nullable="false" comment="Order ID"/>
+        <column xsi:type="int" name="subscription_id" unsigned="true" nullable="false" comment="Subscription ID"/>
+        <column xsi:type="varchar" name="kind" length="10" nullable="false" default="renewal" comment="parent or renewal"/>
+        <column xsi:type="int" name="due_at" unsigned="true" nullable="false" default="0" comment="Due date"/>
+        <column xsi:type="int" name="applied_at" unsigned="true" nullable="false" default="0"
+                comment="Payment applied to the subscription"/>
+        <constraint xsi:type="primary" referenceId="PRIMARY">
+            <column name="order_id"/>
+            <column name="subscription_id"/>
+        </constraint>
+        <index referenceId="BLOKBAY_SUBSCRIPTION_ORDER_SUBSCRIPTION_ID" indexType="btree">
+            <column name="subscription_id"/>
+        </index>
+    </table>
+</schema>

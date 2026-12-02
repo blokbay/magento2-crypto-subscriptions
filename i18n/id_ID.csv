@@ -1,0 +1,96 @@
+every week,setiap minggu
+every month,setiap bulan
+every year,setiap tahun
+This subscription cannot be cancelled.,Langganan ini tidak dapat dibatalkan.
+Subscription cancelled: it stays active until the end of the period already paid.,Langganan dibatalkan: tetap aktif sampai akhir periode yang sudah dibayar.
+Subscription cancelled.,Langganan dibatalkan.
+Crypto subscriptions,Langganan kripto
+%1 subscription(s) cancelled.,%1 langganan dibatalkan.
+Payment received: your subscription is renewed. Thank you!,Pembayaran diterima: langganan Anda diperpanjang. Terima kasih!
+We are waiting for the confirmation of your payment on the blockchain. This page updates in a few minutes.,Kami menunggu konfirmasi pembayaran Anda di blockchain. Halaman ini diperbarui dalam beberapa menit.
+This payment link is not valid.,Tautan pembayaran ini tidak valid.
+This renewal is already paid. Thank you!,Perpanjangan ini sudah dibayar. Terima kasih!
+This renewal can no longer be paid.,Perpanjangan ini tidak bisa dibayar lagi.
+The crypto payment could not be created. Please try again in a few minutes.,Pembayaran kripto tidak dapat dibuat. Silakan coba lagi dalam beberapa menit.
+The first order of the subscription no longer exists.,Pesanan pertama langganan sudah tidak ada.
+The product of the subscription cannot be added to the order: %1,Produk langganan tidak dapat ditambahkan ke pesanan: %1
+No shipping method is available for the renewal order.,Tidak ada metode pengiriman untuk pesanan perpanjangan.
+The renewal order could not be placed.,Pesanan perpanjangan tidak dapat dibuat.
+Crypto subscription #%1 started. Next payment: %2.,Langganan kripto #%1 dimulai. Pembayaran berikutnya: %2.
+Crypto subscription #%1 renewed. Next payment: %2.,Langganan kripto #%1 diperpanjang. Pembayaran berikutnya: %2.
+Payment reminder sent to the customer.,Pengingat pembayaran telah dikirim ke pelanggan.
+"Blokbay: renewal not paid, the crypto subscription has expired.","Blokbay: perpanjangan tidak dibayar, langganan kripto telah kedaluwarsa."
+Crypto subscription cancelled: renewal no longer due.,Langganan kripto dibatalkan: perpanjangan tidak perlu dibayar lagi.
+Renewal order of crypto subscription #%1. Payment link sent to the customer.,Pesanan perpanjangan untuk langganan kripto #%1. Tautan pembayaran telah dikirim ke pelanggan.
+Every week,Setiap minggu
+Every month,Setiap bulan
+Every year,Setiap tahun
+Active,Aktif
+Cancelled at the end of the period,Dibatalkan di akhir periode
+Suspended,Ditangguhkan
+Cancelled,Dibatalkan
+Expired,Kedaluwarsa
+Ended,Berakhir
+Please sign in or create an account to buy a subscription.,Masuk atau buat akun untuk membeli langganan.
+"Crypto subscription, billed every week.","Langganan kripto, ditagih setiap minggu."
+"Crypto subscription, billed every month.","Langganan kripto, ditagih setiap bulan."
+"Crypto subscription, billed every year.","Langganan kripto, ditagih setiap tahun."
+%1 payments in total.,Total %1 pembayaran.
+Each renewal is paid in crypto from the Pay now link: nothing is taken from your wallet automatically.,Setiap perpanjangan dibayar dengan kripto dari tautan Bayar sekarang: tidak ada yang diambil otomatis dari wallet Anda.
+Blokbay,Blokbay
+Renewals,Perpanjangan
+"Products in subscription are paid in crypto, one period in advance. At every renewal the customer gets a renewal order and an email with a Pay now link: nothing is ever taken from the wallet automatically. Payments use the keys of the ""Crypto (Blokbay)"" payment method and its webhook URL (one webhook for all Blokbay modules).","Produk langganan dibayar dengan kripto, satu periode di muka. Setiap perpanjangan, pelanggan menerima pesanan perpanjangan dan email dengan tautan Bayar sekarang: tidak ada yang diambil otomatis dari wallet. Pembayaran memakai kunci metode pembayaran ""Crypto (Blokbay)"" dan URL webhook-nya (satu webhook untuk semua modul Blokbay)."
+Enabled,Aktif
+Days before the due date to send the renewal,Hari sebelum jatuh tempo untuk mengirim perpanjangan
+The renewal order and the Pay now link are created this many days before the due date.,Pesanan perpanjangan dan tautan Bayar sekarang dibuat sekian hari sebelum jatuh tempo.
+Reminders (days after the due date),Pengingat (hari setelah jatuh tempo)
+"Comma separated, for example 0,3. Only days before the suspension are used.","Dipisahkan koma, misalnya 0,3. Hanya hari sebelum penangguhan yang dipakai."
+Grace period (days),Masa tenggang (hari)
+After the due date plus these days an unpaid subscription is suspended.,"Setelah jatuh tempo ditambah hari ini, langganan yang belum dibayar ditangguhkan."
+Days from the suspension to the expiry,Hari dari penangguhan sampai kedaluwarsa
+A suspended subscription that is still unpaid expires after these days and its renewal order is cancelled.,Langganan yang ditangguhkan dan masih belum dibayar kedaluwarsa setelah hari ini dan pesanan perpanjangannya dibatalkan.
+Email sender,Pengirim email
+Renewal email template,Template email perpanjangan
+Reminder email template,Template email pengingat
+Suspension email template,Template email penangguhan
+Expiry email template,Template email kedaluwarsa
+Cancel the selected subscriptions? Running periods stay active until their end.,Batalkan langganan yang dipilih? Periode berjalan tetap aktif sampai akhir.
+Cancel subscriptions,Batalkan langganan
+ID,ID
+Status,Status
+Customer email,Email pelanggan
+Product,Produk
+Unit price,Harga satuan
+Quantity,Jumlah
+Currency,Mata uang
+Billing period,Periode penagihan
+Payments received,Pembayaran diterima
+Number of payments,Jumlah pembayaran
+Next payment,Pembayaran berikutnya
+Open renewal order ID,ID pesanan perpanjangan terbuka
+Last email,Email terakhir
+Created,Dibuat
+Your subscription has expired,Langganan Anda sudah kedaluwarsa
+Your crypto subscription #%id (%product) has expired because the renewal was not paid.,Langganan kripto #%id (%product) Anda kedaluwarsa karena perpanjangan tidak dibayar.
+You can subscribe again from the store at any time.,Anda bisa berlangganan lagi dari toko kapan saja.
+Manage your subscriptions,Kelola langganan Anda
+Your subscription renewal is ready to pay,Perpanjangan langganan Anda siap dibayar
+Your crypto subscription #%id (%product) renews on %due_date.,Langganan kripto #%id (%product) Anda diperpanjang pada %due_date.
+Renewal order %order: %amount.,Pesanan perpanjangan %order: %amount.
+Pay in crypto from the button below. Nothing is taken from your wallet automatically.,Bayar dengan kripto dari tombol di bawah. Tidak ada yang diambil otomatis dari wallet Anda.
+Pay now,Bayar sekarang
+Pay by %pay_by to keep the subscription active.,Bayar paling lambat %pay_by agar langganan tetap aktif.
+Reminder: your subscription renewal is waiting for payment,Pengingat: perpanjangan langganan Anda menunggu pembayaran
+The renewal of your crypto subscription #%id (%product) is not paid yet.,Perpanjangan langganan kripto #%id (%product) Anda belum dibayar.
+Your subscription is suspended,Langganan Anda ditangguhkan
+Your crypto subscription #%id (%product) is suspended because the renewal was not paid.,Langganan kripto #%id (%product) Anda ditangguhkan karena perpanjangan tidak dibayar.
+Pay the renewal by %expires to reactivate it.,Bayar perpanjangan paling lambat %expires untuk mengaktifkannya kembali.
+You have no crypto subscriptions yet.,Kamu belum punya langganan kripto.
+Subscription,Langganan
+Price,Harga
+Actions,Tindakan
+%1 of %2 payments,%1 dari %2 pembayaran
+Active until %1,Aktif hingga %1
+Pay by %1 to keep the subscription active.,Bayar paling lambat %1 agar langganan tetap aktif.
+Cancel this subscription?,Batalkan langganan ini?
+Cancel subscription,Batalkan langganan

@@ -18,6 +18,9 @@
             <group id="general" translate="label comment" sortOrder="10" showInDefault="1" showInWebsite="1">
                 <label>Renewals</label>
                 <comment>Products in subscription are paid in crypto, one period in advance. At every renewal the customer gets a renewal order and an email with a Pay now link: nothing is ever taken from the wallet automatically. Payments use the keys of the "Crypto (Blokbay)" payment method and its webhook URL (one webhook for all Blokbay modules).</comment>
+                <field id="connect" type="label" sortOrder="0" showInDefault="1">
+                    <frontend_model>Blokbay\Subscriptions\Block\Adminhtml\System\Config\ConnectStatus</frontend_model>
+                </field>
                 <field id="active" translate="label" type="select" sortOrder="1" showInDefault="1" showInWebsite="1">
                     <label>Enabled</label>
                     <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>

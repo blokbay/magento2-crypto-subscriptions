@@ -1,6 +1,9 @@
 every week,каждую неделю
 every month,каждый месяц
 every year,каждый год
+"This module uses the Blokbay connection of the ""Crypto (Blokbay)"" payment method: connect or reconnect your account there, once for all.","Этот модуль использует подключение к Blokbay способа оплаты «Crypto (Blokbay)»: подключите или переподключите аккаунт там, один раз для всех."
+"Connect your Blokbay account in the ""Crypto (Blokbay)"" payment method (one click): this module uses its keys.",Подключите аккаунт Blokbay в способе оплаты «Crypto (Blokbay)» (в один клик): этот модуль использует его ключи.
+Open the Blokbay payment settings,Открыть настройки оплаты Blokbay
 This subscription cannot be cancelled.,Эту подписку нельзя отменить.
 Subscription cancelled: it stays active until the end of the period already paid.,Подписка отменена: она действует до конца уже оплаченного периода.
 Subscription cancelled.,Подписка отменена.
@@ -31,6 +34,22 @@ Suspended,Приостановлена
 Cancelled,Отменена
 Expired,Истекла
 Ended,Завершена
+Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created.,Blokbay не принимает сохранённый секретный ключ (он был заменён или введён с ошибкой): платежи создать нельзя.
+Connect again,Подключить заново
+"Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute.","Сейчас не удаётся связаться с Blokbay, поэтому статус показать нельзя. Обнови страницу через минуту."
+Connected: the API keys are valid.,Подключено: API-ключи действительны.
+Wallet set: your customers can pay with %s.,Кошелёк указан: твои клиенты могут платить в %s.
+No wallet address yet: customers cannot pay until you add the address where you want to be paid.,"Адрес кошелька ещё не указан: клиенты не смогут платить, пока ты не добавишь адрес для получения оплаты."
+Add your wallet,Добавить кошелёк
+"Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back.","Уведомления о платежах не настроены: Blokbay не знает адрес этого сайта, поэтому платежи подтверждаются только когда клиент возвращается."
+"Payment notifications go to another site (%s), not to this site.","Уведомления о платежах уходят на другой сайт (%s), а не на этот."
+Payment notifications work: last event received on %s.,Уведомления о платежах работают: последнее событие получено %s.
+No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page.,На этот сайт ещё не пришло ни одного уведомления о платеже. Отправь тестовое событие из панели Blokbay и обнови страницу.
+Send a test event,Отправить тестовое событие
+Last payment received: %1$s %2$s on %3$s.,"Последний полученный платёж: %1$s %2$s, %3$s."
+No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet.,"Платежей пока нет. Сделай настоящий тестовый платёж на 1 USD и посмотри, как он придёт на твой кошелёк."
+Status,Статус
+Make a 1 USD test payment,Сделать тестовый платёж на 1 USD
 Please sign in or create an account to buy a subscription.,"Войдите или создайте аккаунт, чтобы оформить подписку."
 "Crypto subscription, billed every week.","Подписка в криптовалюте, оплата каждую неделю."
 "Crypto subscription, billed every month.","Подписка в криптовалюте, оплата каждый месяц."
@@ -57,7 +76,6 @@ Expiry email template,Шаблон письма об окончании
 Cancel the selected subscriptions? Running periods stay active until their end.,Отменить выбранные подписки? Текущие периоды действуют до своего окончания.
 Cancel subscriptions,Отменить подписки
 ID,ID
-Status,Статус
 Customer email,Email покупателя
 Product,Товар
 Unit price,Цена за единицу

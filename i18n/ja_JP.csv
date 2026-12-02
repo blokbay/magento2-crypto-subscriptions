@@ -1,6 +1,9 @@
 every week,毎週
 every month,毎月
 every year,毎年
+"This module uses the Blokbay connection of the ""Crypto (Blokbay)"" payment method: connect or reconnect your account there, once for all.",このモジュールは支払い方法「Crypto (Blokbay)」の Blokbay 接続を使います。アカウントの接続や再接続はそちらで一度行えば、すべてに適用されます。
+"Connect your Blokbay account in the ""Crypto (Blokbay)"" payment method (one click): this module uses its keys.",支払い方法「Crypto (Blokbay)」で Blokbay アカウントを接続してください（ワンクリック）。このモジュールはそのキーを使います。
+Open the Blokbay payment settings,Blokbay の支払い設定を開く
 This subscription cannot be cancelled.,この定期購入は解約できません。
 Subscription cancelled: it stays active until the end of the period already paid.,定期購入を解約しました。支払い済みの期間の終わりまで有効です。
 Subscription cancelled.,サブスクリプションをキャンセルしました。
@@ -31,6 +34,22 @@ Suspended,停止中
 Cancelled,キャンセル済み
 Expired,期限切れ
 Ended,終了
+Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created.,保存されているシークレットキーを Blokbay が受け付けません（置き換えられたか、入力に誤りがあります）。支払いを作成できません。
+Connect again,再接続
+"Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute.",現在 Blokbay に接続できないため、ステータスを表示できません。1 分後にこのページを再読み込みしてください。
+Connected: the API keys are valid.,接続済み：API キーは有効です。
+Wallet set: your customers can pay with %s.,ウォレット設定済み：お客様は %s で支払えます。
+No wallet address yet: customers cannot pay until you add the address where you want to be paid.,ウォレットアドレスが未設定です。受取先アドレスを追加するまで、お客様は支払えません。
+Add your wallet,ウォレットを追加
+"Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back.",支払い通知が設定されていません。Blokbay がこのサイトのアドレスを把握していないため、支払いはお客様が戻ったときにのみ確認されます。
+"Payment notifications go to another site (%s), not to this site.",支払い通知はこのサイトではなく、別のサイト（%s）に送られています。
+Payment notifications work: last event received on %s.,支払い通知は正常です：最後のイベント受信日時 %s。
+No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page.,このサイトにはまだ支払い通知が届いていません。Blokbay ダッシュボードからテストイベントを送信し、このページを再読み込みしてください。
+Send a test event,テストイベントを送信
+Last payment received: %1$s %2$s on %3$s.,最後に受け取った支払い：%1$s %2$s（%3$s）。
+No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet.,まだ支払いを受け取っていません。1 USD の実際のテスト支払いを行い、ウォレットに届くのを確認してください。
+Status,ステータス
+Make a 1 USD test payment,1 USD のテスト支払いを行う
 Please sign in or create an account to buy a subscription.,定期購入を購入するには、ログインするかアカウントを作成してください。
 "Crypto subscription, billed every week.",暗号資産での定期購入（毎週請求）。
 "Crypto subscription, billed every month.",暗号資産での定期購入（毎月請求）。
@@ -57,7 +76,6 @@ Expiry email template,失効メールのテンプレート
 Cancel the selected subscriptions? Running periods stay active until their end.,選択した定期購入を解約しますか？進行中の期間は終了まで有効です。
 Cancel subscriptions,定期購入を解約
 ID,ID
-Status,ステータス
 Customer email,お客様のメール
 Product,商品
 Unit price,単価

@@ -1,6 +1,9 @@
 every week,हर हफ़्ते
 every month,हर महीने
 every year,हर साल
+"This module uses the Blokbay connection of the ""Crypto (Blokbay)"" payment method: connect or reconnect your account there, once for all.","यह मॉड्यूल भुगतान विधि ""Crypto (Blokbay)"" के Blokbay कनेक्शन का उपयोग करता है: अपना खाता वहीं एक बार कनेक्ट या दोबारा कनेक्ट करें, सभी के लिए।"
+"Connect your Blokbay account in the ""Crypto (Blokbay)"" payment method (one click): this module uses its keys.","अपना Blokbay खाता भुगतान विधि ""Crypto (Blokbay)"" में कनेक्ट करें (एक क्लिक में): यह मॉड्यूल उसकी कुंजियों का उपयोग करता है।"
+Open the Blokbay payment settings,Blokbay भुगतान सेटिंग खोलें
 This subscription cannot be cancelled.,इस सदस्यता को रद्द नहीं किया जा सकता।
 Subscription cancelled: it stays active until the end of the period already paid.,सदस्यता रद्द हुई: यह पहले से भुगतान की गई अवधि के अंत तक सक्रिय रहेगी।
 Subscription cancelled.,सब्सक्रिप्शन रद्द कर दिया गया।
@@ -31,6 +34,22 @@ Suspended,निलंबित
 Cancelled,रद्द
 Expired,समाप्त
 Ended,पूरा हुआ
+Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created.,Blokbay सहेजी गई गुप्त कुंजी स्वीकार नहीं करता (वह बदल दी गई है या गलत लिखी गई है): भुगतान नहीं बनाए जा सकते।
+Connect again,फिर से जोड़ें
+"Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute.","अभी Blokbay से संपर्क नहीं हो पा रहा, इसलिए स्थिति नहीं दिखाई जा सकती। एक मिनट बाद यह पेज फिर लोड करें।"
+Connected: the API keys are valid.,जुड़ा हुआ: API कुंजियां मान्य हैं।
+Wallet set: your customers can pay with %s.,वॉलेट सेट है: आपके ग्राहक %s से भुगतान कर सकते हैं।
+No wallet address yet: customers cannot pay until you add the address where you want to be paid.,"अभी कोई वॉलेट पता नहीं है: जब तक आप वह पता नहीं जोड़ते जहां आपको भुगतान चाहिए, ग्राहक भुगतान नहीं कर सकते।"
+Add your wallet,अपना वॉलेट जोड़ें
+"Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back.","भुगतान सूचनाएं सेट नहीं हैं: Blokbay को इस साइट का पता नहीं मालूम, इसलिए भुगतान की पुष्टि तभी होती है जब ग्राहक वापस आता है।"
+"Payment notifications go to another site (%s), not to this site.","भुगतान सूचनाएं किसी दूसरी साइट (%s) पर जा रही हैं, इस साइट पर नहीं।"
+Payment notifications work: last event received on %s.,भुगतान सूचनाएं काम कर रही हैं: आखिरी इवेंट %s को मिला।
+No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page.,इस साइट पर अभी तक कोई भुगतान सूचना नहीं पहुंची। अपने Blokbay डैशबोर्ड से एक परीक्षण इवेंट भेजें और यह पेज फिर लोड करें।
+Send a test event,परीक्षण इवेंट भेजें
+Last payment received: %1$s %2$s on %3$s.,"आखिरी प्राप्त भुगतान: %1$s %2$s, %3$s को।"
+No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet.,अभी तक कोई भुगतान नहीं मिला। 1 USD का असली परीक्षण भुगतान करें और उसे अपने वॉलेट में आते देखें।
+Status,स्थिति
+Make a 1 USD test payment,1 USD का परीक्षण भुगतान करें
 Please sign in or create an account to buy a subscription.,सदस्यता खरीदने के लिए साइन इन करें या खाता बनाएँ।
 "Crypto subscription, billed every week.","क्रिप्टो सदस्यता, हर सप्ताह बिल।"
 "Crypto subscription, billed every month.","क्रिप्टो सदस्यता, हर महीने बिल।"
@@ -57,7 +76,6 @@ Expiry email template,समाप्ति ईमेल टेम्पले�
 Cancel the selected subscriptions? Running periods stay active until their end.,चुनी गई सदस्यताएँ रद्द करें? चल रही अवधियाँ अपने अंत तक सक्रिय रहेंगी।
 Cancel subscriptions,सदस्यताएँ रद्द करें
 ID,ID
-Status,स्थिति
 Customer email,ग्राहक ईमेल
 Product,उत्पाद
 Unit price,इकाई मूल्य

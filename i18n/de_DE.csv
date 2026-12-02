@@ -1,6 +1,9 @@
 every week,jede Woche
 every month,jeden Monat
 every year,jedes Jahr
+"This module uses the Blokbay connection of the ""Crypto (Blokbay)"" payment method: connect or reconnect your account there, once for all.","Dieses Modul nutzt die Blokbay-Verbindung der Zahlungsart „Crypto (Blokbay)“: Verbinden oder verbinden Sie Ihr Konto dort, einmal für alle."
+"Connect your Blokbay account in the ""Crypto (Blokbay)"" payment method (one click): this module uses its keys.",Verbinden Sie Ihr Blokbay-Konto in der Zahlungsart „Crypto (Blokbay)“ (ein Klick): Dieses Modul nutzt deren Schlüssel.
+Open the Blokbay payment settings,Blokbay-Zahlungseinstellungen öffnen
 This subscription cannot be cancelled.,Dieses Abo kann nicht gekündigt werden.
 Subscription cancelled: it stays active until the end of the period already paid.,Abo gekündigt: Es bleibt bis zum Ende des bereits bezahlten Zeitraums aktiv.
 Subscription cancelled.,Abonnement gekündigt.
@@ -31,6 +34,22 @@ Suspended,Pausiert
 Cancelled,Gekündigt
 Expired,Abgelaufen
 Ended,Beendet
+Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created.,Blokbay akzeptiert den gespeicherten geheimen Schlüssel nicht (er wurde ersetzt oder falsch eingegeben): Zahlungen können nicht erstellt werden.
+Connect again,Erneut verbinden
+"Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute.","Blokbay ist gerade nicht erreichbar, daher kann der Status nicht angezeigt werden. Lade diese Seite in einer Minute neu."
+Connected: the API keys are valid.,Verbunden: Die API-Schlüssel sind gültig.
+Wallet set: your customers can pay with %s.,Wallet eingerichtet: Deine Kunden können mit %s bezahlen.
+No wallet address yet: customers cannot pay until you add the address where you want to be paid.,"Noch keine Wallet-Adresse: Kunden können erst bezahlen, wenn du die Adresse hinzufügst, an die du bezahlt werden möchtest."
+Add your wallet,Wallet hinzufügen
+"Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back.","Zahlungsbenachrichtigungen sind nicht eingerichtet: Blokbay kennt die Adresse dieser Website nicht, daher werden Zahlungen erst bestätigt, wenn der Kunde zurückkehrt."
+"Payment notifications go to another site (%s), not to this site.","Zahlungsbenachrichtigungen gehen an eine andere Website (%s), nicht an diese."
+Payment notifications work: last event received on %s.,Zahlungsbenachrichtigungen funktionieren: letztes Ereignis empfangen am %s.
+No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page.,Bisher ist keine Zahlungsbenachrichtigung auf dieser Website angekommen. Sende ein Testereignis aus deinem Blokbay-Dashboard und lade diese Seite neu.
+Send a test event,Testereignis senden
+Last payment received: %1$s %2$s on %3$s.,Letzte Zahlung erhalten: %1$s %2$s am %3$s.
+No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet.,"Noch keine Zahlung erhalten. Mache eine echte Testzahlung über 1 USD und sieh zu, wie sie in deiner Wallet ankommt."
+Status,Status
+Make a 1 USD test payment,Testzahlung über 1 USD machen
 Please sign in or create an account to buy a subscription.,"Melde dich an oder erstelle ein Konto, um ein Abo zu kaufen."
 "Crypto subscription, billed every week.","Krypto-Abo, wöchentlich abgerechnet."
 "Crypto subscription, billed every month.","Krypto-Abo, monatlich abgerechnet."
@@ -57,7 +76,6 @@ Expiry email template,E-Mail-Vorlage Ablauf
 Cancel the selected subscriptions? Running periods stay active until their end.,Ausgewählte Abos kündigen? Laufende Zeiträume bleiben bis zu ihrem Ende aktiv.
 Cancel subscriptions,Abos kündigen
 ID,ID
-Status,Status
 Customer email,E-Mail des Kunden
 Product,Produkt
 Unit price,Stückpreis

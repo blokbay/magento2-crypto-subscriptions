@@ -1,6 +1,9 @@
 every week,setiap minggu
 every month,setiap bulan
 every year,setiap tahun
+"This module uses the Blokbay connection of the ""Crypto (Blokbay)"" payment method: connect or reconnect your account there, once for all.","Modul ini memakai koneksi Blokbay dari metode pembayaran ""Crypto (Blokbay)"": hubungkan atau hubungkan ulang akun Anda di sana, sekali untuk semua."
+"Connect your Blokbay account in the ""Crypto (Blokbay)"" payment method (one click): this module uses its keys.","Hubungkan akun Blokbay Anda di metode pembayaran ""Crypto (Blokbay)"" (satu klik): modul ini memakai kuncinya."
+Open the Blokbay payment settings,Buka pengaturan pembayaran Blokbay
 This subscription cannot be cancelled.,Langganan ini tidak dapat dibatalkan.
 Subscription cancelled: it stays active until the end of the period already paid.,Langganan dibatalkan: tetap aktif sampai akhir periode yang sudah dibayar.
 Subscription cancelled.,Langganan dibatalkan.
@@ -31,6 +34,22 @@ Suspended,Ditangguhkan
 Cancelled,Dibatalkan
 Expired,Kedaluwarsa
 Ended,Berakhir
+Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created.,Blokbay tidak menerima kunci rahasia yang tersimpan (sudah diganti atau salah ketik): pembayaran tidak bisa dibuat.
+Connect again,Hubungkan lagi
+"Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute.","Blokbay tidak dapat dihubungi saat ini, jadi status tidak bisa ditampilkan. Muat ulang halaman ini dalam satu menit."
+Connected: the API keys are valid.,Terhubung: kunci API valid.
+Wallet set: your customers can pay with %s.,Wallet sudah diatur: pelangganmu bisa membayar dengan %s.
+No wallet address yet: customers cannot pay until you add the address where you want to be paid.,Belum ada alamat wallet: pelanggan tidak bisa membayar sampai kamu menambahkan alamat tempat kamu ingin dibayar.
+Add your wallet,Tambahkan wallet-mu
+"Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back.","Notifikasi pembayaran belum diatur: Blokbay tidak mengetahui alamat situs ini, jadi pembayaran baru dikonfirmasi saat pelanggan kembali."
+"Payment notifications go to another site (%s), not to this site.","Notifikasi pembayaran dikirim ke situs lain (%s), bukan ke situs ini."
+Payment notifications work: last event received on %s.,Notifikasi pembayaran berfungsi: event terakhir diterima pada %s.
+No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page.,Belum ada notifikasi pembayaran yang sampai ke situs ini. Kirim event uji dari dasbor Blokbay-mu lalu muat ulang halaman ini.
+Send a test event,Kirim event uji
+Last payment received: %1$s %2$s on %3$s.,Pembayaran terakhir diterima: %1$s %2$s pada %3$s.
+No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet.,Belum ada pembayaran diterima. Lakukan pembayaran uji sungguhan sebesar 1 USD dan lihat pembayaran itu tiba di wallet-mu.
+Status,Status
+Make a 1 USD test payment,Lakukan pembayaran uji 1 USD
 Please sign in or create an account to buy a subscription.,Masuk atau buat akun untuk membeli langganan.
 "Crypto subscription, billed every week.","Langganan kripto, ditagih setiap minggu."
 "Crypto subscription, billed every month.","Langganan kripto, ditagih setiap bulan."
@@ -57,7 +76,6 @@ Expiry email template,Template email kedaluwarsa
 Cancel the selected subscriptions? Running periods stay active until their end.,Batalkan langganan yang dipilih? Periode berjalan tetap aktif sampai akhir.
 Cancel subscriptions,Batalkan langganan
 ID,ID
-Status,Status
 Customer email,Email pelanggan
 Product,Produk
 Unit price,Harga satuan

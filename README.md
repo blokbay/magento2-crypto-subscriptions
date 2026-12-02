@@ -21,7 +21,7 @@ Composer: `composer require blokbay/module-crypto-subscriptions`, or copy this f
 The Magento cron must run (the renewal check runs every hour).
 
 ## Configure
-1. Set up the payment method **Crypto (Blokbay)** (keys and webhook URL `https://your-store/blokbay/webhook/index`). One webhook URL serves all Blokbay modules.
+1. Connect your store in the payment method **Crypto (Blokbay)** with one click (**Connect with Blokbay**, or the wallet-only start; keys and webhook URL are set up for you, or paste them by hand under Advanced settings; webhook URL `https://your-store/blokbay/webhook/index`). One webhook URL serves all Blokbay modules.
 2. Stores > Configuration > Blokbay > **Crypto subscriptions**: days before the due date to send the renewal (default 3), reminders after the due date (default 0,3), grace period (default 7 days), days from the suspension to the expiry (default 14), email sender and templates.
 3. Edit a simple, virtual or downloadable product, group **Blokbay Crypto Subscription**: *Sell as a crypto subscription* = Yes, billing period (week, month, year) and number of payments (0 = until cancelled). The product page shows the terms.
 
@@ -35,4 +35,5 @@ The Magento cron must run (the renewal check runs every hour).
 - Command line: `bin/magento blokbay:subscriptions:run [--time=<unix>] [--subscription=<id>]`.
 
 ## Changelog
+- 1.1.0: Blokbay account status (keys, wallet, payment notifications, last payment) at the top of the settings, with a link to the "Crypto (Blokbay)" payment method where "Connect with Blokbay" (or the wallet-only start) is done once for the whole store; requires the Blokbay payment module 1.3.
 - 1.0.0: first version.

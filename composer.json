@@ -1,10 +1,10 @@
 {
     "name": "blokbay/module-crypto-subscriptions",
-    "description": "Blokbay Crypto Subscriptions for Magento 2: weekly, monthly or yearly subscriptions paid in USDT, USDC, ETH, BTC or SOL with a renewal order and a Pay now link each period, paid straight to the merchant's wallet, 1% per payment.",
+    "description": "Crypto subscriptions for Magento 2 and Adobe Commerce by Blokbay, a decentralized crypto payment gateway: weekly, monthly or yearly plans paid in USDT, USDC, ETH, BTC or SOL straight to your own wallet.",
     "type": "magento2-module",
     "version": "1.0.0",
     "license": "MIT",
-    "keywords": ["magento", "adobe commerce", "subscriptions", "recurring payments", "crypto", "bitcoin", "usdt", "usdc", "stablecoin", "blokbay"],
+    "keywords": ["magento", "adobe commerce", "subscriptions", "recurring payments", "crypto", "bitcoin", "usdt", "usdc", "stablecoin", "blokbay", "decentralized crypto payment gateway", "non-custodial", "crypto payments", "magento2"],
     "homepage": "https://blokbay.com/crypto-payment-gateway",
     "authors": [{ "name": "Blokbay", "email": "mail@blokbay.com", "homepage": "https://blokbay.com" }],
     "support": { "email": "mail@blokbay.com", "docs": "https://blokbay.com/docs/api" },
